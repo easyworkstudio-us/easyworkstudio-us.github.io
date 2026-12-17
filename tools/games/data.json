@@ -1,0 +1,2293 @@
+{
+ "games": [
+  {
+   "slug": "light-the-isles",
+   "kind": "mobile",
+   "stores": {
+    "google_play": "https://play.google.com/store/apps/details?id=com.HardWorkStudio.LogicIsles",
+    "app_store": "https://apps.apple.com/app/id6830809965"
+   },
+   "en": {
+    "title": "Light the Isles: Logic Puzzle",
+    "short": "Hashi bridges and lighthouse grids. Two fresh brain teasers each day, offline",
+    "full": "Seamark is a calm collection of logic puzzles drawn on an old sea chart. Every day brings two puzzles of the day, one Bridges and one Lighthouses. Solve them, keep your streak going and chart the islands of the archipelago piece by piece.\n\nNEW: MOORINGS AND FLEET\nTwo more sea puzzles join the chart. Moorings (also known as Tents & Trees): moor one boat next to every buoy; boats never touch, and the numbers count boats in each row and column. Fleet (a solo fleet puzzle, also known as Bimaru): find the hidden ships from the row and column counts. Moorings arrives on your second day, Fleet after your first week; from then on every day brings four puzzles of the day.\n\nBRIDGES (HASHI)\nConnect the islands with bridges. The number on an island tells how many bridges it has. At most two bridges join a pair of islands, bridges never cross, and in the end every island is connected. This puzzle is also known as Hashi or Hashiwokakero, one of the classic Japanese logic puzzles.\n\nLIGHTHOUSES\nPlace one lighthouse in every row, every column and every coloured region. Lighthouses never touch, not even at the corners. Tap once to mark a cell with a cross, double-tap to light a lighthouse. If you enjoy Star Battle grids, you will feel at home.\n\nWHAT'S ON BOARD\n• Two puzzles of the day, and 720 more in packs from easy to hard\n• Every puzzle has exactly one solution that logic alone can reach, no guessing\n• Hints explain the next step in words and point at the cells that matter\n• A logbook of solving techniques that opens as you meet them\n• Stars for solving without mistakes and within the par time\n• Six islands to chart; each one gives a new lighthouse or chart style\n• A calendar of past puzzles, streaks and medals of the month\n• Google Play Games: achievements, leaderboards for the puzzles of the day and the best streak, cloud save\n• Plays offline. No time limit: the clock only counts for stars and the daily leaderboards\n\nPLAYED FAIRLY\nAds appear between puzzles, never during one. Videos for an extra hint or a second chance are always optional. In-app purchases: no ads, hint packs and the Captain's set of looks. Island rewards are earned by playing and are never sold.\n\nIf you like Sudoku or Nonograms and want daily logic puzzles that respect your time, set sail with Seamark.\n\nGame languages: English, Russian, Spanish, Portuguese, German, French and Indonesian."
+   },
+   "ru": {
+    "title": "Зажги маяки: головоломка",
+    "short": "Мосты-хаси и маяки: две задачи каждый день. Спокойная игра для ума, без сети",
+    "full": "Лоция — спокойные логические головоломки на старинной морской карте. Каждый день — две задачи дня: «Мосты» и «Маяки». Решайте их, держите серию и наносите на карту острова архипелага, кусочек за кусочком.\n\nНОВОЕ: «ШВАРТОВКА» И «ЭСКАДРА»\nНа карте ещё два морских вида. «Швартовка»: у каждого буя пришвартуйте одну лодку; лодки не касаются, а числа показывают, сколько лодок в строке и столбце. «Эскадра» (одиночный морской бой, бимару): найдите спрятанные корабли по числам у строк и столбцов. «Швартовка» откроется на второй день, «Эскадра» — через неделю; дальше каждый день — четыре задачи дня.\n\nМОСТЫ (ХАСИ)\nСоедините острова мостами. Число на острове — сколько у него мостов. Между двумя островами не больше двух мостов, мосты не пересекаются, а в конце все острова связаны. Эта головоломка известна как хаси (хасивокакэро) — одна из классических японских логических головоломок.\n\nМАЯКИ\nПоставьте по одному маяку в каждую строку, каждый столбец и каждую цветную область. Маяки не касаются друг друга даже углами. Одно касание — крестик, двойное касание — маяк. Если вам нравится «Звёздная битва», здесь вы как дома.\n\nЧТО В ИГРЕ\n• Две задачи дня и ещё 720 головоломок в наборах от лёгких до сложных\n• У каждой задачи одно решение, и к нему ведёт только логика, без угадывания\n• Подсказка объясняет следующий ход словами и показывает нужные клетки\n• Журнал приёмов: записи открываются, когда приём впервые нужен\n• Звёзды за решение без ошибок и быстрее нормы\n• Шесть островов на карте; за каждый — новый маяк или стиль карты\n• Календарь прошлых задач, серия дней и медали месяца\n• Google Play Игры: достижения, рекорды задач дня и лучшей серии, сохранение в облаке\n• Играть можно без интернета. Без ограничения времени: часы влияют только на звёзды и рекорды дня\n\nЧЕСТНО\nРеклама — только между задачами, никогда во время решения. Видео за лишнюю подсказку или второй шанс — всегда по желанию. Покупки в игре: без рекламы, наборы подсказок и капитанский набор маяков. Награды за острова не продаются: их получают только игрой.\n\nЕсли вы любите судоку и японские кроссворды и хотите логические головоломки на каждый день, которые бережут ваше время, — поднимайте паруса.\n\nВ игре: английский, русский, испанский, португальский, немецкий, французский и индонезийский."
+   },
+   "category": "GAME_PUZZLE",
+   "contentRating": "3+",
+   "app_store_name": "Seamark: Daily Logic Puzzles",
+   "genre": {
+    "en": "Puzzle",
+    "ru": "Головоломка"
+   },
+   "shots": {
+    "en": [
+     {
+      "src": "/assets/games/light-the-isles/shot-en-1",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/light-the-isles/shot-en-2",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/light-the-isles/shot-en-3",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/light-the-isles/shot-en-4",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/light-the-isles/shot-en-5",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/light-the-isles/shot-en-6",
+      "w": 720,
+      "h": 1280
+     }
+    ],
+    "ru": [
+     {
+      "src": "/assets/games/light-the-isles/shot-ru-1",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/light-the-isles/shot-ru-2",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/light-the-isles/shot-ru-3",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/light-the-isles/shot-ru-4",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/light-the-isles/shot-ru-5",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/light-the-isles/shot-ru-6",
+      "w": 720,
+      "h": 1280
+     }
+    ]
+   },
+   "og": {
+    "en": "/assets/games/light-the-isles/og.jpg",
+    "ru": "/assets/games/light-the-isles/og.jpg"
+   },
+   "og_size": {
+    "en": [
+     1200,
+     1200
+    ],
+    "ru": [
+     1200,
+     1200
+    ]
+   }
+  },
+  {
+   "slug": "orb-busters",
+   "kind": "mobile",
+   "stores": {
+    "google_play": "https://play.google.com/store/apps/details?id=com.HardWorkStudio.OrbKeep",
+    "app_store": "https://apps.apple.com/app/id6830810426"
+   },
+   "en": {
+    "title": "Orb Busters: Peg Roguelike",
+    "short": "Drop plasma orbs through your ship's reactor and blast the alien swarm offline.",
+    "full": "Orb Keep is a roguelike defense game in space. The colony on Kepler-9 has fallen, and its last survivors fled aboard the Keep. Now an alien swarm hunts the ship through the stars, and every shot you fire is a bouncing plasma orb.\n\nDrop the orb through the ship's reactor and watch it ricochet through a field of glowing nodes. Every node it touches charges the guns. Crit nodes double the shot, bombs light up the nodes around them and hit every lane, recharge nodes bring the whole reactor back. When the orb lands, the turrets on the Keep's bow fire plasma bolts up the lane at the enemy ship in front.\n\nBUILD YOUR OWN REACTOR\nSpecial nodes you win or buy are yours to place: bombs where your orbs fall most, crits along the edges, a recharge node in a corner. The reactor stays the way you built it for the whole run.\n\nALIEN SHIPS OF FOUR RANKS, THREE BOSSES\nFrom drones and interceptors to jammers that black out your nodes and cloaked phantoms. Each act ends with a boss: the Hive Mother, the Siege Dreadnought and the Swarm Heart. Hits chain into NICE, GREAT, AWESOME and UNSTOPPABLE combos, and you feel every hit with vibration (it can be turned off).\n\nMINI-GAMES IN EVERY RUN\nTake the gunner's seat and shoot down fighters in first person, steer through an asteroid belt for salvage, or hack an enemy reactor in three throws. The better you play, the better the reward.\n\nA STORY TO FLY THROUGH\nA short story intro on the burning colony, then three acts: the orbit of Kepler-9, the asteroid belt and the swarm gate. A run takes about 20 minutes and is saved after every move, so you can stop at any time.\n\n18 ORBS, 31 MODULES, 5 SHIPS\nSplinter orbs split in three, Embers burn through nodes and Twins fly in pairs, while a Warp orb passes through the walls. Modules bend the rules of this roguelike defense. Fly the Keep, the Viper, the Forge or the Smuggler, each with their own orbs and module, or the Vanguard flagship.\n\nA REASON TO COME BACK\n• Every run gives experience that unlocks orbs, modules and ships\n• Ten difficulty levels; from 6 on they change the rules\n• The daily run: five minutes, the same seed for everyone, a weekly rule, streaks and month trophies\n• Google Play Games: achievements, Daily Run and Highest Win leaderboards, cloud save\n\nFAIR PLAY\nOrb Keep shows ads between screens, never in a battle. Videos for a second chance or more choices are optional. The shop has No Ads, ship looks, orb trails and the Vanguard flagship, which you can fly once for free first; it never flies in the daily run. The game plays offline and needs no account.\n\nIf you like turn-based strategy, physics and the \"one more run\" pull of a roguelike defense, the Keep is waiting.\n\nIn the game: English, Russian, Spanish, Portuguese, German, French and Indonesian."
+   },
+   "ru": {
+    "title": "Orb Busters: рогалик с шарами",
+    "short": "Заряжай реактор корабля плазмой и отбивайся от роя пришельцев офлайн.",
+    "full": "«Крепость орбов» — космический рогалик в жанре защиты. Колония на Кеплере-9 пала, последние выжившие бежали на корабле «Крепость». Теперь рой пришельцев гонится за ним среди звёзд, и каждый твой выстрел — прыгающий плазменный орб.\n\nБросай орб в реактор корабля и смотри, как он отскакивает от светящихся узлов. Каждый задетый узел заряжает орудия. Крит удваивает залп, бомба зажигает соседние узлы и бьёт по всем коридорам, перезарядка возвращает весь реактор. Когда орб падает в порт, турели на носу «Крепости» бьют плазмой по вражескому кораблю впереди.\n\nСОБЕРИ СВОЙ РЕАКТОР\nОсобые узлы из наград и от торговца ты ставишь сам: бомбы туда, куда чаще падают орбы, криты по краям, перезарядку в угол. Реактор остаётся таким до конца забега.\n\nКОРАБЛИ ПРИШЕЛЬЦЕВ ЧЕТЫРЁХ РАНГОВ И ТРИ БОССА\nОт дронов и перехватчиков до глушителей, гасящих узлы, и призраков под маскировкой. В конце каждого акта — босс: Матка улья, Осадный дредноут и Сердце роя. Удары складываются в комбо КЛАСС, МОЩНО, ВЕЛИКОЛЕПНО и НЕУДЕРЖИМО, а каждое попадание отдаётся вибрацией (её можно выключить).\n\nМИНИ-ИГРЫ В КАЖДОМ ЗАБЕГЕ\nСядь за турель и сбивай истребители от первого лица, проведи корабль сквозь пояс астероидов за трофеями или взломай вражеский реактор за три броска. Чем лучше играешь, тем лучше награда.\n\nСЮЖЕТ\nКороткое интро на горящей колонии, затем три акта: орбита Кеплера-9, пояс астероидов и врата роя. Забег длится около 20 минут и сохраняется после каждого хода — можно остановиться в любой момент.\n\n18 ОРБОВ, 31 МОДУЛЬ, 5 КОРАБЛЕЙ\nОсколочный делится на три, Уголёк прожигает узлы, Близнецы летят парой, Портал проходит сквозь стены. Модули меняют правила этого рогалика. Летай на «Крепости», «Гадюке», «Кузне» или «Контрабандисте» — у каждого свои орбы и модуль — или на флагмане «Авангард».\n\nЗАЧЕМ ВОЗВРАЩАТЬСЯ\n• Каждый забег даёт опыт, он открывает орбы, модули и корабли\n• Десять уровней сложности; с шестого они меняют правила\n• Забег дня: пять минут, у всех один сид, правило недели, серии и трофеи месяца\n• Google Play Игры: достижения, таблицы «Забег дня» и «Высшая победа», сохранение в облаке\n\nЧЕСТНАЯ ИГРА\nРеклама — только между экранами, никогда в бою. Видео за второй шанс или дополнительный выбор — по желанию. В магазине: «Без рекламы», облики корабля, следы орбов и флагман «Авангард», на котором сначала можно бесплатно слетать один раз; в забеге дня его нет. Игра работает офлайн и без аккаунта.\n\nЕсли ты любишь пошаговые стратегии, физику и «ещё один забег» — «Крепость» ждёт.\n\nЯзыки игры: английский, русский, испанский, португальский, немецкий, французский и индонезийский."
+   },
+   "category": "GAME_STRATEGY",
+   "contentRating": "3+",
+   "app_store_name": "Orb Keep — Roguelike Defense",
+   "genre": {
+    "en": "Strategy",
+    "ru": "Стратегия"
+   },
+   "shots": {
+    "en": [
+     {
+      "src": "/assets/games/orb-busters/shot-en-1",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/orb-busters/shot-en-2",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/orb-busters/shot-en-3",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/orb-busters/shot-en-4",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/orb-busters/shot-en-5",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/orb-busters/shot-en-6",
+      "w": 720,
+      "h": 1280
+     }
+    ],
+    "ru": [
+     {
+      "src": "/assets/games/orb-busters/shot-ru-1",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/orb-busters/shot-ru-2",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/orb-busters/shot-ru-3",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/orb-busters/shot-ru-4",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/orb-busters/shot-ru-5",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/orb-busters/shot-ru-6",
+      "w": 720,
+      "h": 1280
+     }
+    ]
+   },
+   "og": {
+    "en": "/assets/games/orb-busters/og.jpg",
+    "ru": "/assets/games/orb-busters/og.jpg"
+   },
+   "og_size": {
+    "en": [
+     1200,
+     1200
+    ],
+    "ru": [
+     1200,
+     1200
+    ]
+   }
+  },
+  {
+   "slug": "silly-fish",
+   "kind": "mobile",
+   "stores": {
+    "google_play": "https://play.google.com/store/apps/details?id=com.HardWorkStudio.SillyPond"
+   },
+   "en": {
+    "title": "Silly Fish! Go Fishing Pond",
+    "short": "Cast, hook and catch 56 silly fish. Cozy offline fishing game",
+    "full": "Go fishing! Silly Fish! is a cozy fishing game where you cast a line, hook a bite and catch 56 very silly fish. A relaxing offline fishing game with a big collection and an aquarium of your own.\n\nSilly Fish! is a cozy fishing game about very silly fish. Each one is half animal, half everyday object: a teapot carp, a sofa whale, a slipper catfish, a sausage sturgeon. Cast a line, see what bites, and keep your favorites in an aquarium of your own.\n\nHOW IT PLAYS\n• Hold and drag to aim the cast: near or far, left or right.\n• Wait for the float to dive, then tap to hook.\n• Hold to reel in. When the fish pulls hard, let go for a moment so the line doesn't snap.\n• Big catches earn size medals: bronze, silver, gold and the crown.\n• Prefer a real motion? Turn on the swing cast in Settings and cast by swinging the phone like a rod (uses the gyroscope).\n\nSIX WATERS\nA quiet pond, a fast river, the sea, an ice hole, a coral reef and a lake above the clouds. Each one has its own fish and wildlife, its own plants and sounds and its own weather. Some fish come out only at night and others only in the rain.\n\n56 SILLY FISH AND A TRAP\nThe Fishdex keeps track of what you have caught and what is still out there. Golden, rainbow and glowing fish are rare finds, and every Saturday a guest fish shows up in all six waters for a week. There is also a crayfish trap by the shore: set it, come back in 25 minutes and see which of its 12 creatures wandered in, from the mitten crayfish to the trumpet lobster.\n\nAN AQUARIUM THAT EARNS\nThe fish you keep swim in your aquarium and bring in shells, even while the game is closed (at half speed, for up to two hours).\n\nGEAR THAT WEARS OUT\nIt is no hardcore fishing simulator, but your gear still needs looking after. Rods wear down with use. Pull a big fish the wrong way or snag the line on lilies, stones or reeds, and a rod can break. Repair it for shells or buy it again (the starter twig rod never breaks). The shop also has an echo sounder that shows where fish gather, groundbait, a radio and three boats for deeper water.\n\nTHE FISH INSPECTOR\nSome rare fish are protected, and some rods are banned. The inspector drops by and hands out fines. A radio gives you a minute's warning, and once the inspector arrives you have 10 seconds to let protected fish go and hide anything you shouldn't have. A clean check earns a small reward.\n\nLETTERS IN BOTTLES\nTwelve letters from Captain Pickles, shipwrecked somewhere along the six waters, drift in one by one. Follow them to the end and the captain's chest is yours.\n\nEVERY DAY AND EVERY WEEKEND\n• A daily gift, three daily tasks and a 30-step monthly track.\n• A weekend championship from Thursday to Saturday: every shell you earn counts toward a bronze, silver or gold cup.\n• Old Mitch, a local old-timer, shows you the ropes in the first few minutes.\n\nTHE HONEST PART\n• The game is supported by ads. Where the law requires it, it asks for your consent first.\n• Watching a video for a bonus is always optional.\n• Optional purchases: the Storm rod, which never breaks; no ads (bonus videos stay available); an aquarium decor set. Shells are never sold for money.\n• The whole fishing game plays offline. Ads and purchases need a connection.\n\nIf you like a cozy fishing game with a sense of humor, a big collection to fill and the occasional visit from the fish inspector, Silly Fish! is waiting by the water.\n\nIn the game: English, Russian, Spanish, Portuguese, German, French and Indonesian."
+   },
+   "ru": {
+    "title": "Чудо-Пруд: смешная рыбалка",
+    "short": "На рыбалку! Забрось удочку и поймай 56 нелепых рыб. Уютная игра без интернета",
+    "full": "Рыбалка в «Чудо-Пруду»: уютная игра про рыбалку, где ты забрасываешь удочку, подсекаешь и ловишь 56 очень нелепых рыб. Спокойная рыбалка без интернета, большая коллекция и собственный аквариум.\n\n«Чудо-Пруд» — уютная игра-рыбалка с очень нелепыми рыбами. Каждая — наполовину животное, наполовину бытовая вещь: Чайникарп, Кит-диван или Сом в тапочках. Забросьте удочку и посмотрите, кто клюнет, а любимцев поселите в собственный аквариум.\n\nКАК ЛОВИТЬ\n• Зажмите и потяните, чтобы прицелиться: ближе или дальше, левее или правее.\n• Дождитесь, пока поплавок нырнёт, и нажмите — это подсечка.\n• Держите палец, чтобы тянуть. Если рыба сильно рвётся, на секунду отпустите, иначе леска лопнет.\n• За крупный улов дают медали размера: бронзу, серебро, золото и корону.\n• Хочется настоящего движения? Включите в настройках «Заброс взмахом» и забрасывайте, взмахнув телефоном, как удочкой (нужен гироскоп).\n\nШЕСТЬ ВОДОЁМОВ\nТихий пруд, быстрая речка, море, лунка во льду, коралловый риф и озеро над облаками. У каждого места свои рыбы и живность, свои растения и звуки и своя погода. Одни рыбы выходят только ночью, другие — только в дождь.\n\n56 РЫБ И РАКОЛОВКА\nРыбодекс помнит, кого вы уже поймали и кто ещё гуляет на воле. Золотые, радужные и светящиеся рыбы попадаются редко, а каждую субботу во всех шести водоёмах на неделю появляется рыба-гость. У берега стоит раколовка: поставьте её и загляните через 25 минут. В неё попадаются 12 разных обитателей — раки, крабы, креветки и даже Лобстер-труба.\n\nАКВАРИУМ, КОТОРЫЙ ПРИНОСИТ РАКУШКИ\nРыбы, которых вы оставили себе, плавают в аквариуме и приносят ракушки, даже когда игра закрыта (вполсилы, до двух часов).\n\nСНАСТИ ИЗНАШИВАЮТСЯ\nЭто не хардкорный симулятор рыбалки, но за снастями следить придётся. Удочки изнашиваются. Неудачно потянули крупную рыбу или зацепили леску за кувшинку, камень или камыш — удочка может сломаться. Её можно починить за ракушки или купить заново (стартовая удочка-веточка не ломается никогда). В магазине есть ещё эхолот, который показывает, где собралась рыба, прикормка, рация и три лодки для выхода на глубину.\n\nРЫБНАДЗОР\nЧасть редких рыб под охраной, а некоторые удочки запрещены. Рыбнадзор приезжает с проверками и выписывает штрафы. Рация предупреждает за минуту, а когда инспектор на месте, у вас 10 секунд, чтобы отпустить охраняемых рыб и спрятать лишнее. За чистую проверку полагается небольшая награда.\n\nПИСЬМА В БУТЫЛКАХ\nДвенадцать писем от капитана Огурцова, потерпевшего крушение где-то на шести водоёмах, приплывают по одному. Пройдите по ним до конца — и сундук капитана ваш.\n\nКАЖДЫЙ ДЕНЬ И КАЖДЫЕ ВЫХОДНЫЕ\n• Подарок дня, три задания на день и шкала месяца из 30 ступеней.\n• Чемпионат выходных с четверга по субботу: каждая заработанная ракушка идёт в зачёт бронзового, серебряного или золотого кубка.\n• Дед Митя, старый рыбак, в первые минуты покажет, что к чему.\n\nЧЕСТНО О ДЕНЬГАХ\n• Игра живёт за счёт рекламы. Там, где этого требует закон, она сначала спрашивает согласие.\n• Видео за бонус — всегда по желанию.\n• Покупки по желанию: Штормовая удочка, которая никогда не ломается; отключение рекламы (видео за бонусы остаются); набор декора для аквариума. Ракушки за деньги не продаются.\n• Эта игра-рыбалка работает без интернета. Реклама и покупки — только при подключении.\n\nЕсли вам по душе неспешная игра-рыбалка с чувством юмора, большая коллекция и редкие визиты рыбнадзора, «Чудо-Пруд» ждёт у воды.\n\nВ игре: английский, русский, испанский, португальский, немецкий, французский и индонезийский."
+   },
+   "category": "GAME_CASUAL",
+   "contentRating": "3+",
+   "genre": {
+    "en": "Casual",
+    "ru": "Казуальная"
+   },
+   "shots": {
+    "en": [
+     {
+      "src": "/assets/games/silly-fish/shot-en-1",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/silly-fish/shot-en-2",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/silly-fish/shot-en-3",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/silly-fish/shot-en-4",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/silly-fish/shot-en-5",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/silly-fish/shot-en-6",
+      "w": 720,
+      "h": 1280
+     }
+    ],
+    "ru": [
+     {
+      "src": "/assets/games/silly-fish/shot-ru-1",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/silly-fish/shot-ru-2",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/silly-fish/shot-ru-3",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/silly-fish/shot-ru-4",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/silly-fish/shot-ru-5",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/silly-fish/shot-ru-6",
+      "w": 720,
+      "h": 1280
+     }
+    ]
+   },
+   "og": {
+    "en": "/assets/games/silly-fish/og.jpg",
+    "ru": "/assets/games/silly-fish/og.jpg"
+   },
+   "og_size": {
+    "en": [
+     1200,
+     1200
+    ],
+    "ru": [
+     1200,
+     1200
+    ]
+   }
+  },
+  {
+   "slug": "merge-sprouts",
+   "kind": "mobile",
+   "stores": {
+    "google_play": "https://play.google.com/store/apps/details?id=com.HardWorkStudio.SillySprouts"
+   },
+   "en": {
+    "title": "Merge Sprouts! Fruit Pets",
+    "short": "Game for kids: plant seeds, merge sprouts, grow 42 funny fruit pets",
+    "full": "Merge sprouts and grow funny fruit pets! Merge Sprouts! is a cozy merge game for kids and families: plant a seed, merge two identical creatures and collect all 42.\n\nPlant a seed and see who pops out: a Banacat! A Cactushark! A Carrosaurus! Merge Sprouts! is a cozy merge garden game where every plant grows into a funny little creature.\n\nHow to play\n• Plant seeds in your garden beds and wait a few seconds.\n• Pick the sprout and put it on the board. It earns coins.\n• Merge two identical sprouts into a bigger, sillier one.\n• Spend coins on more seeds, open more beds and unlock new families.\n\n42 creatures to collect\nSeven plant families grow in this merge garden: banana cats, cactus sharks, carrot dinosaurs, blueberry bunnies, strawberry frogs, mushroom owls and dragon fruits. Each family has six stages, from tiny Banakitten to King Bananyan. Every creature you find goes into your Sproutdex.\n\nGolden and rainbow surprises\nSome sprouts grow golden (3 times the coins) or rainbow (10 times the coins). Fill your sticker album and earn special frames for the Sproutdex.\n\nWeather in the garden\nThe sky changes every few minutes. Rain makes sprouts grow twice as fast, golden hour brings more golden ones, and under a rainbow, rainbow sprouts show up more often.\n\nThings happen\nCatch leaves blowing in the wind, shoo the birds off the beds, scrub muddy puddles and chase caterpillars away. Every tap gives you coins.\n\nDecorate your garden\nPut sunflowers, birdhouses and bunting in your garden and give the baby sprouts little hats, all with the coins you earn.\n\nEvery day\n• A daily gift that grows with your streak\n• Three tasks a day and a weekly chest\n• Seasonal festivals with limited-time creatures\n• Your garden keeps earning for up to 2 hours while you're away\n\nMade for kids and families\n• A friendly rainbow cloud shows the way and reads the hints aloud\n• Plays offline, no sign-up, no chats\n• Bright 3D characters, simple taps and drags\n• The game shows ads suitable for children. Reward videos play only when you tap the video button\n• Purchases (a garden party set, no ads, coins) open only behind a grown-ups' check; nothing is offered to the child during play\n\nStart your own merge garden and grow the silliest creatures around!\n\nGame languages: English, Russian, Spanish, Portuguese, German, French and Indonesian."
+   },
+   "ru": {
+    "title": "Чудо-Грядка: мерж зверят",
+    "short": "Мерж-игра для детей: сажай семена, соединяй чудинок, собери 42 зверушки",
+    "full": "Соединяй ростки и расти смешных фруктовых зверят! «Чудо-Грядка» — уютная мерж-игра для детей и всей семьи: посади семечко, соедини двух одинаковых зверушек и собери все 42.\n\nПосади семечко и посмотри, кто вырастет: Банакот! Кактоакула! Морковозавр! «Чудо-Грядка» — уютная мерж-игра в огороде, где каждое растение превращается в смешную зверушку.\n\nКак играть\n• Сажай семена на грядки и подожди несколько секунд.\n• Собери чудинку и поставь её на поле — она приносит монетки.\n• Это игра-слияние: соединяй двух одинаковых чудинок в одну, побольше и посмешнее.\n• Покупай семена, открывай новые грядки и новые семейства.\n\n42 чудинки в коллекцию\nВ мерж-огороде растут семь семейств: бананокоты, кактоакулы, морковозавры, черничные зайцы, клубничные лягушки, грибосовы и драконфруты. В каждом шесть ступеней — от крошки Бананёнка до Короля Бананяна. Каждая находка попадает в Чудодекс.\n\nЗолотые и радужные\nИногда вырастают золотые чудинки (в 3 раза больше монет) и радужные (в 10 раз больше). Собирай альбом наклеек и рамки для Чудодекса.\n\nПогода\nНебо меняется каждые несколько минут: в дождь всё растёт вдвое быстрее, в золотой час чаще вырастают золотые, а под радугой — радужные.\n\nВ саду что-то происходит\nЛови листья на ветру, прогоняй птичек с грядок, отмывай лужи и стряхивай гусениц. За каждое нажатие — монетки.\n\nУкрашай сад\nСтавь подсолнухи, скворечники и флажки, надевай малышам шапочки — всё за монетки, заработанные в игре.\n\nКаждый день\n• Ежедневный подарок: чем дольше серия, тем он больше\n• Три задания в день и сундук недели\n• Сезонные фестивали с особыми чудинками\n• Пока тебя нет, огород приносит монеты до 2 часов\n\nДля детей и всей семьи\n• Можно играть без интернета, без регистрации и без чатов\n• Яркие 3D-персонажи, простые нажатия и перетаскивания\n• В игре есть реклама, подходящая для детей. Видео за награду — только когда ты сам нажмёшь кнопку с видео\n• Покупки (набор «Праздник в саду», без рекламы, монеты) — только за проверкой для взрослых; ребёнку во время игры ничего не предлагают\n\nЗаведи свой мерж-огород и вырасти самых смешных чудинок!\n\nЯзыки игры: русский, английский, испанский, португальский, немецкий, французский и индонезийский."
+   },
+   "category": "GAME_CASUAL",
+   "contentRating": "3+",
+   "genre": {
+    "en": "Casual",
+    "ru": "Казуальная"
+   },
+   "shots": {
+    "en": [
+     {
+      "src": "/assets/games/merge-sprouts/shot-en-1",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/merge-sprouts/shot-en-2",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/merge-sprouts/shot-en-3",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/merge-sprouts/shot-en-4",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/merge-sprouts/shot-en-5",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/merge-sprouts/shot-en-6",
+      "w": 720,
+      "h": 1280
+     }
+    ],
+    "ru": [
+     {
+      "src": "/assets/games/merge-sprouts/shot-ru-1",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/merge-sprouts/shot-ru-2",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/merge-sprouts/shot-ru-3",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/merge-sprouts/shot-ru-4",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/merge-sprouts/shot-ru-5",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/merge-sprouts/shot-ru-6",
+      "w": 720,
+      "h": 1280
+     }
+    ]
+   },
+   "og": {
+    "en": "/assets/games/merge-sprouts/og.jpg",
+    "ru": "/assets/games/merge-sprouts/og.jpg"
+   },
+   "og_size": {
+    "en": [
+     1200,
+     1200
+    ],
+    "ru": [
+     1200,
+     1200
+    ]
+   }
+  },
+  {
+   "slug": "heist-puzzle",
+   "kind": "mobile",
+   "stores": {
+    "google_play": "https://play.google.com/store/apps/details?id=com.HardWorkStudio.CleanHeist"
+   },
+   "en": {
+    "title": "Heist Puzzle: Thief Brain Game",
+    "short": "Thief puzzle: sneak past guards, lasers and cameras. Grab the loot and escape!",
+    "full": "Heist Puzzle is a thief puzzle and a brain game in one: plan every move, sneak past guards, cameras and lasers, grab the loot and escape. A turn-based heist puzzle where thinking beats reflexes.\n\nHeist Puzzle is a stealth puzzle game about the tidiest thief in town. Every heist is a little diorama: guards walk their beats, cameras turn, lasers blink. You make one move, the world makes one move. Plan the gap, slip through, grab the trophy and get back to the door.\n\nThe collector Grosso bought up the city's stolen relics, and the police can't touch him. So you take them all back, district by district, right up to his mansion. Vera, your fixer on the radio, talks you through the first heists by voice, and an animated intro tells the story.\n\nNobody gets hurt. There are no weapons and no fights: if a guard spots you, they simply walk you out, and you try again.\n\nHOW A HEIST WORKS\n• Tap the tile you want to step to, or swipe. Every move is a turn.\n• Guards look a few tiles ahead. Watchmen turn on the spot, sleepers doze off, patrols walk their routes.\n• Cameras and lasers don't catch you, they ring the alarm: then you have eight moves to get out.\n• Squeaky boards make noise, and guards come to look.\n\nTHREE TOOLS\n• Smoke: hides you and the tiles around you for four turns.\n• Coin: throw it and nearby guards walk over to check, then go back.\n• Disguise: guards look straight through you. Cameras don't.\n\nTHREE STARS\nEscape without an alarm, take every bag of loot, and finish within the move limit. Each limit comes from a solver that found the shortest perfect heist, so every star is possible.\n\nA NEW HEIST EVERY DAY\nThe heist of the day is the same for everyone. You get one try for the record, then practice as much as you like and share your result.\n\nA CITY TO ROB\n77 heists across Old Town, the Museum Quarter, Bank Row, the Skyline and the Harbor, each district with its own look: a hand-made tutorial district, puzzles that get trickier as you go, and a hand-made finale in Grosso's mansion. Steal the Golden Duck, the Jade Cat, a Ruby Egg and other priceless oddities.\n\nSTUCK? REPLAY? DRESS UP?\n• Hint: \"show the next move\" lets the solver point out your next move when you're stuck.\n• Archive: replay past heists of the day from the calendar.\n• Wardrobe: outfits for the thief, earned by playing through daily streaks, stars and districts. Looks only.\n\nComic-noir art, a walking-bass jazz soundtrack and short turn-based levels you can play in a few minutes. If you like stealth puzzle games where thinking beats reflexes, this heist is yours.\n\nAds are shown between heists. Videos are optional: they can rewind two moves after you get caught, show the guards' next steps with an X-ray, or give a hint. Purchases are one-time, never packs: the Mastermind kit (hints, X-ray and rewind without videos, no ads, plus a mastermind coat for the thief) or No ads, which only removes the ads between heists. New players can borrow the kit once for 15 minutes. Nothing in the game is random and nothing bought changes a puzzle: the hint only shows what the solver would do. Plays offline.\n\nIn the game: English, Russian, Spanish, Portuguese, German, French, Indonesian."
+   },
+   "ru": {
+    "title": "Чистое дело: головоломка вора",
+    "short": "Головоломка про вора: обойди охрану, лазеры и камеры, забери трофей и уйди!",
+    "full": "«Чистое дело» — головоломка про вора и игра для ума: продумай каждый ход, обойди охрану, камеры и лазеры, забери добычу и уйди незамеченным. Пошаговое ограбление, где голова важнее реакции.\n\n«Чистое дело» — пошаговая стелс-головоломка про самого аккуратного вора в городе. Каждое ограбление — маленькая диорама: охрана ходит по маршрутам, камеры поворачиваются, лазеры мигают. Ты делаешь ход — мир делает ход. Найди окно, проскользни, забери трофей и вернись к двери.\n\nКоллекционер Гроссо скупил краденые реликвии города, и полиция его не тронет. Так что ты забираешь всё обратно, район за районом, вплоть до его особняка. Вера, связная по рации, голосом проведёт тебя через первые ограбления, а анимированное вступление расскажет историю.\n\nБез насилия. Ни оружия, ни драк: если охранник тебя заметил, он просто выводит тебя за дверь, и можно попробовать ещё раз.\n\nКАК УСТРОЕНО ОГРАБЛЕНИЕ\n• Тапни по клетке, куда хочешь шагнуть, или проведи пальцем. Каждый шаг — ход.\n• Охрана видит на несколько клеток вперёд. Сторож стоит и поворачивается, соня засыпает, патруль ходит по маршруту.\n• Камеры и лазеры не ловят, а включают тревогу: после неё на побег остаётся восемь ходов.\n• Скрипучие доски шумят, и охрана идёт проверить.\n\nТРИ ИНСТРУМЕНТА\n• Дым прячет тебя и соседние клетки на четыре хода.\n• Монетка: брось её, и охранники рядом пойдут посмотреть, а потом вернутся.\n• Маскировка: охрана смотрит сквозь тебя. Камеры — нет.\n\nТРИ ЗВЕЗДЫ\nУйди без тревоги, забери всю добычу и уложись в лимит ходов. Каждый лимит посчитал решатель, который нашёл самое короткое идеальное ограбление, так что любая звезда достижима.\n\nНОВОЕ ДЕЛО КАЖДЫЙ ДЕНЬ\nОграбление дня одинаковое для всех. Одна попытка на рекорд, потом тренируйся сколько хочешь и делись результатом.\n\nГОРОД ДЛЯ ОГРАБЛЕНИЙ\n77 ограблений в пяти районах: Старый город, Музейный квартал, Банковская улица, Высотки и Порт. У каждого района свой облик. Первый район собран вручную как обучение, дальше головоломки становятся хитрее, а финал в особняке Гроссо тоже сделан вручную. Укради Золотую уточку, Нефритовую кошку, Рубиновое яйцо и другие бесценные диковины.\n\nЗАСТРЯЛ? ХОЧЕШЬ ПЕРЕИГРАТЬ? ПЕРЕОДЕНЬСЯ\n• Подсказка «покажи следующий ход»: решатель покажет твой следующий ход, если застрял.\n• Архив: прошлые ограбления дня можно пройти заново из календаря.\n• Гардероб: наряды для вора, их зарабатывают игрой: ежедневными сериями, звёздами и районами. Только внешний вид.\n\nРисунок в стиле комикс-нуар, джаз с шагающим басом и короткие пошаговые уровни на несколько минут. Если любишь стелс-головоломки, где думать важнее, чем быстро жать, — это ограбление для тебя.\n\nРеклама показывается между ограблениями. Видео необязательны: они могут отмотать два хода после поимки, показать следующие шаги охраны в рентгене или дать подсказку. Покупки разовые, без наборов: набор вдохновителя (подсказки, рентген и перемотка без видео, без рекламы и плащ вдохновителя для вора) или «Без рекламы», который убирает только рекламу между ограблениями. Новичок может один раз взять набор на 15 минут. В игре нет случайностей, и купленное не меняет головоломку: подсказка лишь показывает ход решателя. Играется без интернета.\n\nВ игре: английский, русский, испанский, португальский, немецкий, французский, индонезийский."
+   },
+   "category": "GAME_PUZZLE",
+   "contentRating": "3+",
+   "genre": {
+    "en": "Puzzle",
+    "ru": "Головоломка"
+   },
+   "shots": {
+    "en": [
+     {
+      "src": "/assets/games/heist-puzzle/shot-en-1",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/heist-puzzle/shot-en-2",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/heist-puzzle/shot-en-3",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/heist-puzzle/shot-en-4",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/heist-puzzle/shot-en-5",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/heist-puzzle/shot-en-6",
+      "w": 720,
+      "h": 1280
+     }
+    ],
+    "ru": [
+     {
+      "src": "/assets/games/heist-puzzle/shot-ru-1",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/heist-puzzle/shot-ru-2",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/heist-puzzle/shot-ru-3",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/heist-puzzle/shot-ru-4",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/heist-puzzle/shot-ru-5",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/heist-puzzle/shot-ru-6",
+      "w": 720,
+      "h": 1280
+     }
+    ]
+   },
+   "og": {
+    "en": "/assets/games/heist-puzzle/og.jpg",
+    "ru": "/assets/games/heist-puzzle/og.jpg"
+   },
+   "og_size": {
+    "en": [
+     1200,
+     1200
+    ],
+    "ru": [
+     1200,
+     1200
+    ]
+   }
+  },
+  {
+   "slug": "cling-on",
+   "kind": "mobile",
+   "stores": {
+    "google_play": "https://play.google.com/store/apps/details?id=com.HardWorkStudio.DontLetGo"
+   },
+   "en": {
+    "title": "Cling On! Rage Climber",
+    "short": "Rage climber: climb a junk tower with two fingers, or 2 players on one phone",
+    "full": "Cling on and don't let go! Cling On! is a rage climber about a 100 m tower of junk: two fingers, two hands, and a long way to fall.\n\nYour climber has two hands. You have two fingers. That is the whole game — and the whole problem.\n\nCling On! is a rage climbing game about a 100 m tower of junk. Put a finger on the left half of the screen and it is the left hand; the right half is the right hand. Slide a finger and the hand goes there; it grabs what you put it on. Holding on? Slide that finger down and you pull yourself up. Lift a finger and that hand lets go. Lift both and you fall.\n\nThe tower is made of fridges, pianos, wardrobes, bathtubs, ladders, shopping carts — and rubber ducks. Wood and cloth hold anywhere. A smooth fridge door holds only at the corner. A rubber duck holds for about a second, then your hand slides off. Lamps and tyres swing on ropes. Every 10 m there is a ledge with a ladder: catch your breath before the next stretch.\n\n• Classic: no checkpoints. A fall is a fall, sometimes half the tower. Pure rage climbing.\n• Calm: a flag on every ledge. Fell? Go back to your last flag.\n• 2 players on one phone: a hand each. Player 1 takes the left half of the screen, player 2 the right. One holds while the other reaches — and the game tells you who let go.\n• Your ghost: race the best climb you ever did.\n• Big falls replay themselves, with a counter of every metre lost. Share the clip (a 9:16 video) if you dare.\n• Streamer mode: a big height counter and nothing else on screen.\n• Hats and gloves: earned by height, or one of your choice for a video.\n• Works offline. No account.\n\nA rage climbing game should be hard but fair: no ads right after a fall and no random rewards. Ads are optional reward videos and an occasional ad on the way back to the menu. In Classic you can switch on a belay: fall past a ledge and the rope stops you on it, so a fall costs 10 m at most. Belays come as a free 10-minute trial, 1 for a video or a pack of 10. Other one-time purchases remove the ads or unlock all hats and gloves.\n\nClimb alone, climb with a friend, and don't let go.\n\nThe game speaks English, Russian, Spanish, Portuguese, German, French and Indonesian."
+   },
+   "ru": {
+    "title": "Не отпускай! Лезь наверх",
+    "short": "Сложный скалолаз: лезь на башню хлама двумя пальцами — или вдвоём, по руке",
+    "full": "Держись и лезь наверх! «Не отпускай» — сложная игра про скалолаза и башню хлама высотой 100 метров: два пальца, две руки и очень долго падать.\n\nУ скалолаза две руки. У тебя два пальца. В этом вся игра — и вся проблема.\n\n«Не отпускай» — игра про скалолаза и башню хлама высотой 100 метров. Палец на левой половине экрана — левая рука, на правой — правая. Ведёшь пальцем — рука идёт туда и хватается там, куда ты её поставил. Держишься? Веди этот палец вниз — и подтянешься. Поднял палец — рука отпустила. Поднял оба — летишь.\n\nБашня сложена из холодильников, пианино, шкафов, ванн, лестниц, тележек — и резиновых уток. За дерево и ткань держится везде. За гладкую дверь холодильника — только за угол. За резиновую утку — секунду, потом рука соскальзывает. Лампы и покрышки качаются на верёвках. Каждые 10 метров — уступ с лестницей: можно перевести дух.\n\n• Классика: без чекпоинтов. Упал — так упал, бывает и на полбашни.\n• Спокойный режим: флажок на каждом уступе. Сорвался — вернись к последнему.\n• Игра на двоих на одном телефоне: каждому по руке. Игрок 1 — левая половина экрана, игрок 2 — правая. Один держит, другой тянется — а игра скажет, кто отпустил.\n• Твой призрак: обгони свой лучший подъём.\n• Большое падение повторяется само, со счётчиком каждого потерянного метра. Можно поделиться клипом — видео 9:16.\n• Режим стримера: крупный счётчик высоты и больше ничего на экране.\n• Шапки и перчатки: за высоту или одну на выбор за видео.\n• Работает без интернета. Без аккаунта.\n\nСкалолаз падает больно, но честно: никакой рекламы сразу после падения и никаких случайных наград. Реклама — видео за награду по желанию и иногда ролик по пути в меню. В классике можно включить страховку: сорвёшься ниже уступа — верёвка удержит тебя на нём, и падение стоит не больше 10 м. Страховка — это бесплатные 10 минут на пробу, 1 за видео или набор из 10. Другие разовые покупки убирают рекламу или открывают все шапки и перчатки.\n\nЛезь один, лезь вдвоём — и не отпускай.\n\nИгра говорит на английском, русском, испанском, португальском, немецком, французском и индонезийском."
+   },
+   "category": "GAME_ARCADE",
+   "contentRating": "3+",
+   "genre": {
+    "en": "Arcade",
+    "ru": "Аркада"
+   },
+   "shots": {
+    "en": [
+     {
+      "src": "/assets/games/cling-on/shot-en-1",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/cling-on/shot-en-2",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/cling-on/shot-en-3",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/cling-on/shot-en-4",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/cling-on/shot-en-5",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/cling-on/shot-en-6",
+      "w": 720,
+      "h": 1280
+     }
+    ],
+    "ru": [
+     {
+      "src": "/assets/games/cling-on/shot-ru-1",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/cling-on/shot-ru-2",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/cling-on/shot-ru-3",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/cling-on/shot-ru-4",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/cling-on/shot-ru-5",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/cling-on/shot-ru-6",
+      "w": 720,
+      "h": 1280
+     }
+    ]
+   },
+   "og": {
+    "en": "/assets/games/cling-on/og.jpg",
+    "ru": "/assets/games/cling-on/og.jpg"
+   },
+   "og_size": {
+    "en": [
+     1200,
+     1200
+    ],
+    "ru": [
+     1200,
+     1200
+    ]
+   }
+  },
+  {
+   "slug": "tinker-karts",
+   "kind": "mobile",
+   "stores": {
+    "google_play": "https://play.google.com/store/apps/details?id=com.HardWorkStudio.TinkerKarts"
+   },
+   "en": {
+    "title": "Kart Build Race: Tinker Karts",
+    "short": "Build a kart from parts and race it over hills on 120 tracks. Car game for kids",
+    "full": "Build a kart and race it! Tinker Karts is a car builder and hill racing game for kids: snap parts together, press Go and drive your own car over hills, ramps and bridges.\n\nTinker Karts is a car builder game for kids: grab some cardboard, a few wheels and a motor, build a kart of your own and drive it!\n\nDrag parts onto the workbench and they click into place by themselves. There is no wrong car: if it has no wheels, it simply stays put until you add some. Press Go and test your creation on hills, ramps, wobbly bridges and ponds — and even on the Moon.\n\nBUILD YOUR OWN CAR\n• 17 parts: wooden, iron and foam frames; small, big, monster and spiked wheels; a motor and a turbo motor\n• Gadgets: a spring, a balloon, a rocket, a wing, a propeller and a cargo box\n• Foam floats, springs jump, balloons make the car lighter, rockets give it a dash, a propeller pushes it through water\n• Ready-made plans for when you want a hint\n• Paint your kart and put up to three stickers wherever you like\n\nDRIVE AND RACE\n• Two big pedals: gas and brake\n• Separate Jump and Rocket buttons for springs and rockets\n• Fell into a pit? You are back at the last flag right away\n\n120 TRACKS IN 8 WORLDS\n• The Backyard, the Quarry, the Pier, the Mountains, the Building Site, the Desert, the Jungle and the Moon\n• Jumps and bridges, lakes and currents, ice and conveyor belts, trampolines, sand and mud, and low gravity\n• Every world tests your car builder skills in its own way: a boat for the pier, spikes for the ice, a balloon for the Moon\n• Three stars on every track: reach the flag, collect three nuts and bring the cargo home in one piece — an egg, an ice cube or a cake\n• Stars open new parts and new worlds\n\nTHE ENDLESS ROAD\n• How far can you get on one tank? Grab the fuel cans, pass the 100 m signs and beat your record\n\nUPGRADE AND COLLECT\n• Earn bolts in every race and upgrade parts up to level 5\n• Open boxes with paints, stickers and a small wheel\n• A task every day, sometimes with a garage rule like \"small wheels only\"; seven tasks bring a gift box\n• A part of the week every Saturday: a magnet, a bouncy wheel and more\n\nFOR PARENTS\nTinker Karts is a car builder for kids aged 6–12. No chats and no accounts. Progress is saved on the device, and the game works offline. It shows ads suitable for children between tracks; reward videos are always optional. Optional in-app purchases (no ads between tracks, bolt packs, a set of shiny paints and stickers) are only in a grown-ups' section behind a parent check, and nothing is ever offered during play.\n\nIn the game: English, Russian, Spanish, Portuguese, German, French and Indonesian."
+   },
+   "ru": {
+    "title": "Гаражные гонки: собери карт",
+    "short": "Собери карт из деталей и гоняй по холмам: 120 трасс. Гонки для детей",
+    "full": "Собери карт и гоняй! «Гаражные гонки» — конструктор машинок и гонки по холмам для детей: соедини детали, жми «Поехали!» и веди свою машину через холмы, трамплины и мосты.\n\n«Гаражные гонки» — гонки для детей, где машинку ты собираешь сам: возьми картон, пару колёс и мотор — и поехали!\n\nПеретаскивай детали на верстак, они сами защёлкиваются на место. Неправильной машинки не бывает: если колёс нет, она просто постоит, пока ты их не добавишь. Жми «Поехали!» и проверь своё изобретение на холмах, трамплинах, качающихся мостах, в прудах — и даже на Луне.\n\nСОБЕРИ СВОЮ МАШИНКУ\n• 17 деталей: деревянные, железные и пенопластовые рамы; маленькие и большие колёса, колёса-монстры и колёса с шипами; мотор и турбомотор\n• Приспособления: пружина, шарик, ракета, крыло, пропеллер и короб для груза\n• Пенопласт плавает, пружина прыгает, шарик делает машинку легче, ракета даёт рывок, пропеллер толкает по воде\n• Готовые чертежи — когда нужна подсказка\n• Покрась машинку и наклей до трёх наклеек куда захочешь\n\nЕЗДИ И ГОНЯЙ\n• Две большие педали: газ и тормоз\n• Отдельные кнопки «Прыжок» и «Ракета»\n• Упал в яму? Ты сразу у последнего флажка\n\n120 ТРАСС В 8 МИРАХ\n• Двор, Карьер, Пристань, Горы, Стройка, Пустыня, Джунгли и Луна\n• Трамплины и мосты, озёра и течения, лёд и ленты-транспортёры, батуты, песок и грязь, низкая гравитация\n• Каждый мир требует своей машинки: лодка для пристани, шипы для льда, шарик для Луны\n• На каждой трассе три звезды: доехать до флажка, собрать три гайки и довезти груз целым — яйцо, кубик льда или торт\n• Звёзды открывают новые детали и новые миры\n\nБЕСКОНЕЧНАЯ ДОРОГА\n• Как далеко ты уедешь на одном баке? Собирай канистры, проезжай таблички каждые 100 м и бей свой рекорд\n\nУЛУЧШАЙ И СОБИРАЙ\n• Получай болты за каждый заезд и улучшай детали до 5 уровня\n• Открывай ящики с красками, наклейками и маленьким колесом\n• Каждый день — задание, иногда с правилом гаража: «только маленькие колёса»; семь заданий приносят ящик в подарок\n• Деталь недели каждую субботу: магнит, прыгучее колесо и другие\n\nРОДИТЕЛЯМ\n«Гаражные гонки» — машинки и гонки для детей 6–12 лет. Без чатов и аккаунтов. Прогресс хранится на устройстве, играть можно без интернета. Между трассами показывается реклама, подходящая для детей; ролики за награды — всегда по желанию. Покупки по желанию (без рекламы между трассами, наборы болтов, набор блестящих красок и наклеек) есть только в разделе для взрослых за проверкой для родителей, во время игры ничего не предлагается.\n\nВ игре: английский, русский, испанский, португальский, немецкий, французский и индонезийский."
+   },
+   "category": "GAME_RACING",
+   "contentRating": "3+",
+   "genre": {
+    "en": "Racing",
+    "ru": "Гонки"
+   },
+   "shots": {
+    "en": [
+     {
+      "src": "/assets/games/tinker-karts/shot-en-1",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/tinker-karts/shot-en-2",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/tinker-karts/shot-en-3",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/tinker-karts/shot-en-4",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/tinker-karts/shot-en-5",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/tinker-karts/shot-en-6",
+      "w": 720,
+      "h": 1280
+     }
+    ],
+    "ru": [
+     {
+      "src": "/assets/games/tinker-karts/shot-ru-1",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/tinker-karts/shot-ru-2",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/tinker-karts/shot-ru-3",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/tinker-karts/shot-ru-4",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/tinker-karts/shot-ru-5",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/tinker-karts/shot-ru-6",
+      "w": 720,
+      "h": 1280
+     }
+    ]
+   },
+   "og": {
+    "en": "/assets/games/tinker-karts/og.jpg",
+    "ru": "/assets/games/tinker-karts/og.jpg"
+   },
+   "og_size": {
+    "en": [
+     1200,
+     1200
+    ],
+    "ru": [
+     1200,
+     1200
+    ]
+   }
+  },
+  {
+   "slug": "snoofle",
+   "kind": "mobile",
+   "stores": {
+    "google_play": "https://play.google.com/store/apps/details?id=com.HardWorkStudio.DailySleuth"
+   },
+   "en": {
+    "title": "Snoofle: Find & Spot the Clues",
+    "short": "Kids detective game: find and spot the clues, solve a kind mystery every day",
+    "full": "Find the clues, spot the culprit! Snoofle is a kids detective game: look closer at the room, find hidden clues, compare suspects and solve a kind little mystery every day.\n\nSnoofle is a cosy detective game for curious kids and their families. Every day a fresh little mystery waits in the case file: half of the birthday cake is gone, the hamster is out of his cage, someone drew a moustache on the painting. Nobody gets hurt: these are kind mysteries about cakes, socks and pranks.\n\nIt starts with a story: someone took a bite of the birthday cake! Inspector Badger hands you his magnifier and guides you through your first cases, reading every hint aloud for young readers. Then collect the seven things of the detective kit and unlock Mr. Sock's story chapter by chapter.\n\nHOW A CASE WORKS\n• Look around the room and tap the shiny spots to find clues: paw prints, a tuft of orange fluff, flour, glitter, mud.\n• Meet the suspects. Each card shows their shoes, the colour of their fur or hair and the mess they always carry, so even early readers can compare.\n• Drag a clue onto a suspect: does it fit?\n• Careful, some clues are from this morning! Read what the suspects say. If someone's words explain a clue, it is not proof.\n• Who fits every clue? Press «I know who!» and see a three-frame comic of how it happened.\n\nA DETECTIVE GAME WITH A FAIR ANSWER\nEvery case is checked by a solver, so it has exactly one answer. No guessing: the clues always lead to the culprit. On Saturdays the big case has four suspects and two clues from the morning.\n\nA MYSTERY EVERY DAY\n• The case of the day is the same for everyone, so a family or a class can solve it and compare.\n• Days in a row, ranks from Trainee to Chief Inspector, badges and a case book of solved mysteries.\n• The archive keeps two weeks of cases; a key from each daily case opens an older one.\n• Case codes: type the four-character code from our videos to open exactly that case.\n\nMADE FOR KIDS\n• Short lines with pictures, a magnifier when you are stuck, no timers.\n• Ads for families: a video only when you choose one (an extra magnifier or an archive case), and sometimes an ad after a closed case, never in the middle of one. Optional one-time purchases for grown-ups (no ads, the whole archive) sit behind a question for grown-ups; nothing is ever offered to children during play.\n• No accounts and no chat. Progress stays on the device, and the cases work offline.\n• Links out of the game sit behind a question for grown-ups.\n\nA kids detective game to play together: one reads the lines, the other spots the clues.\n\nIn the game: English, Russian, Spanish, Portuguese, German, French and Indonesian."
+   },
+   "ru": {
+    "title": "Snoofle: детский детектив",
+    "short": "Детский детектив: найди улики и раскрой доброе дело дня вместе с Барсуком",
+    "full": "Найди улики и вычисли виновного! Snoofle — детский детектив: осмотри комнату, найди спрятанные улики, сравни подозреваемых и раскрывай по одному доброму делу каждый день.\n\nSnoofle — уютный детектив для любопытных детей и всей семьи. Каждый день в папке ждёт новое маленькое дело: пропала половина праздничного торта, хомяк сбежал из клетки, кто-то пририсовал картине усы. Никто не пострадал: это добрые загадки про торты, носки и розыгрыши.\n\nВсё начинается с истории: кто-то откусил праздничный торт! Инспектор Барсук вручает тебе лупу и ведёт через первые дела, читая каждую подсказку вслух — для тех, кто только учится читать. Дальше собирай семь вещей набора сыщика и открывай главы истории Мистера Носка.\n\nКАК РАСКРЫТЬ ДЕЛО\n• Осмотри комнату и нажимай на блестящие места: следы лап, рыжий пушок, мука, блёстки, грязь.\n• Познакомься с подозреваемыми. На карточке каждого нарисованы обувь, цвет шерсти или волос и то, чем он всегда испачкан, — сравнивать могут даже те, кто только учится читать.\n• Перетащи улику на подозреваемого: подходит?\n• Осторожно, некоторые улики остались с утра! Читай, что говорят подозреваемые. Если чьи-то слова объясняют улику, это не доказательство.\n• Кто подходит ко всем уликам? Жми «Я знаю, кто!» и смотри комикс из трёх кадров о том, как всё было.\n\nДЕТЕКТИВ С ЧЕСТНЫМ ОТВЕТОМ\nКаждое дело проверяет программа-решатель, поэтому ответ всегда один. Угадывать не нужно: улики всегда приводят к виновнику. По субботам — большое дело: четверо подозреваемых и две утренние улики.\n\nКАЖДЫЙ ДЕНЬ — НОВАЯ ЗАГАДКА\n• Дело дня одинаковое у всех: его можно решить всей семьёй или классом и сравнить.\n• Дни подряд, звания от стажёра до главного инспектора, значки и альбом раскрытых дел.\n• В архиве — дела за две недели; ключ за дело дня открывает старое дело.\n• Коды дел: введи код из четырёх знаков из наших роликов — откроется именно это дело.\n\nСДЕЛАНО ДЛЯ ДЕТЕЙ\n• Короткие фразы с картинками, лупа-подсказка, никаких таймеров.\n• Реклама для семей: видео — только когда ты сам его выбираешь (ещё одна лупа или дело из архива), иногда реклама после раскрытого дела — никогда посреди дела. Разовые покупки для взрослых (без рекламы, весь архив) — за вопросом для взрослых; во время игры ребёнку ничего не предлагают.\n• Без аккаунтов и чатов. Прогресс хранится на устройстве, дела работают без интернета.\n• Ссылки из игры — за вопросом для взрослых.\n\nДетектив для детей, в который удобно играть вместе: один читает реплики, другой ищет улики.\n\nВ игре: английский, русский, испанский, португальский, немецкий, французский и индонезийский."
+   },
+   "category": "GAME_ADVENTURE",
+   "contentRating": "3+",
+   "genre": {
+    "en": "Adventure",
+    "ru": "Приключения"
+   },
+   "shots": {
+    "en": [
+     {
+      "src": "/assets/games/snoofle/shot-en-1",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/snoofle/shot-en-2",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/snoofle/shot-en-3",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/snoofle/shot-en-4",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/snoofle/shot-en-5",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/snoofle/shot-en-6",
+      "w": 720,
+      "h": 1280
+     }
+    ],
+    "ru": [
+     {
+      "src": "/assets/games/snoofle/shot-ru-1",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/snoofle/shot-ru-2",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/snoofle/shot-ru-3",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/snoofle/shot-ru-4",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/snoofle/shot-ru-5",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/snoofle/shot-ru-6",
+      "w": 720,
+      "h": 1280
+     }
+    ]
+   },
+   "og": {
+    "en": "/assets/games/snoofle/og.jpg",
+    "ru": "/assets/games/snoofle/og.jpg"
+   },
+   "og_size": {
+    "en": [
+     1200,
+     1200
+    ],
+    "ru": [
+     1200,
+     1200
+    ]
+   }
+  },
+  {
+   "slug": "beat-pals",
+   "kind": "mobile",
+   "stores": {
+    "google_play": "https://play.google.com/store/apps/details?id=com.HardWorkStudio.BeatPals"
+   },
+   "en": {
+    "title": "Beat Pals: Music Beat Maker",
+    "short": "For kids: mix sounds on 7 singing pals and record your own song",
+    "full": "Beat Pals is a music beat maker for kids: drag a sound onto one of seven funny pals and mix your own song, beat by beat. Every sound fits, so there are no wrong notes.\n\nBeat Pals is a music maker for kids: drag a sound onto one of seven funny pals, and they start playing it right on the beat. Add a bass line, a melody, a voice and a few silly effects, and your own song is ready.\n\nEvery sound fits every other sound. All the loops share one tempo and one key, so whatever you put together sounds like music. There are no wrong choices.\n\nMAKE A SONG\n• 7 pals on a little stage and 20 sounds in 5 colours: beats, bass, melodies, voices and effects\n• Drag a sound onto a pal, or simply tap it; tap the pal to take the sound back\n• The voices sing syllables like \"doo\", \"bom\" and \"la-la\", so a song sounds the same in every language\n\nFIND THE SECRETS\n• The right 4 sounds together open a secret: a short cartoon plays and you get a new sound\n• 5 secrets to find: a rocket trip, a bubble bath, a conga line, a sunrise and a big parade\n• The secret book shows two sounds of each secret, and its button glows when you are close; the rest is up to your ears\n\nRECORD A SONG AND SHARE ITS CODE\n• Record 16 bars your way: step by step, all together, with a quiet middle, or as an echo\n• Every song goes to your album (up to 30 songs) and gets an 8-letter mix code\n• Tell the code to a friend: in their Beat Pals it plays exactly the same song. No internet needed, the code is the song\n\nA NEW BAND AND A SONG EVERY DAY\n• The story starts with a cheeky wind that blows the band's sounds away; a helper guides your child through the first minutes and brings the sounds back one by one\n• Song of the day: 3 small music tasks every day, a star for each\n• Sticker calendar: every day you play adds a sticker and opens stage scenes: beach, forest, snow and space\n• The Moon band: 20 new night sounds, a starry stage and 3 more secrets, free for 60 stars\n\nDRESS UP THE BAND\n• Shades for your first song, crowns for 3 secrets, party hats in a surprise present, headphones on day 7\n\nA music maker with a look of its own: a riso print with halftone dots and bright spot inks. All the music and sounds in the game were made by our studio.\n\nFOR GROWN-UPS\nA beat maker and music maker for kids 6–12. No chats and no accounts. In-app purchases are only in the grown-ups' shop behind a grown-ups' check: the Moon band at once, a costume pack and no ads. Nothing is ever offered to your child during play, and nothing is sold at random. Songs and progress stay on the device, and the game plays offline. The game shows ads suitable for children: a short ad may appear after a song is saved (never in the first session and never while your child is making music), and videos for a hint or a costume are always optional. The privacy policy link and the rating button sit behind a grown-ups' check.\n\nIn the game: English, Russian, Spanish, Portuguese, German, French and Indonesian."
+   },
+   "ru": {
+    "title": "Бит-банда: создай музыку",
+    "short": "Музыкальная игра для детей: миксуй биты на 7 музыкантах и запиши свою песню",
+    "full": "«Бит-банда» — музыкальная игра и бит-мейкер для детей: перетащи звук на одного из семи забавных музыкантов и собери свою песню, бит за битом. Все звуки сочетаются, фальшивых нот не бывает.\n\n«Бит-банда» — музыкальная игра для детей, где ты создаёшь свою музыку: перетащи звук на одного из семи забавных музыкантов, и он сразу заиграет точно в такт. Добавь бас, мелодию, голос и пару смешных эффектов — и твоя песня готова.\n\nВсе звуки подходят друг к другу. Петли играют в одном темпе и одной тональности, поэтому любое сочетание звучит как музыка. Неправильных вариантов нет.\n\nСОБЕРИ ПЕСНЮ\n• 7 музыкантов на маленькой сцене и 20 звуков пяти цветов: биты, бас, мелодии, голоса и эффекты\n• Перетащи звук на музыканта или просто нажми на него; нажми на музыканта, чтобы забрать звук\n• Голоса поют слоги вроде «ду», «бом» и «ла-ла», поэтому песня звучит одинаково на любом языке\n\nНАЙДИ СЕКРЕТЫ\n• Четыре нужных звука вместе открывают секрет: играет короткий мультик, и ты получаешь новый звук\n• 5 секретов: полёт на ракете, пузырьки, паровозик, рассвет и большой парад\n• В книге секретов видны два звука каждого секрета, а когда ты близко, кнопка светится; остальное подскажет слух\n\nЗАПИШИ ПЕСНЮ И ПОДЕЛИСЬ КОДОМ\n• Запиши 16 тактов по-своему: по одному, все вместе, с тихой серединой или перекличкой\n• Каждая песня попадает в альбом (до 30 песен) и получает код микса из 8 символов\n• Скажи код другу: в его «Бит-банде» заиграет точно такая же песня. Интернет не нужен — код и есть песня\n\nНОВАЯ БАНДА И ПЕСНЯ КАЖДЫЙ ДЕНЬ\n• История начинается с озорного ветра, который сдувает звуки банды; помощник ведёт ребёнка первые минуты и возвращает звуки один за другим\n• Песня дня: каждый день 3 маленьких музыкальных задания, за каждое — звезда\n• Календарь наклеек: каждый день игры — новая наклейка и новые сцены: пляж, лес, снег и космос\n• Лунная банда: 20 новых ночных звуков, звёздная сцена и ещё 3 секрета — даром за 60 звёзд\n\nНАРЯДИ БАНДУ\n• Очки — за первую песню, короны — за 3 секрета, колпаки — в подарке-сюрпризе, наушники — на 7-й день\n\nМузыкальный конструктор в своём стиле: ризографическая печать с растровыми точками и яркими плашечными красками. Всю музыку и все звуки в игре создала наша студия.\n\nДЛЯ ВЗРОСЛЫХ\nМузыкальная игра для детей 6–12 лет: создавай музыку без нот и инструментов. Без чатов и аккаунтов. Покупки есть только в магазине для взрослых за проверкой: Лунная банда сразу, набор костюмов и «Без рекламы». Ребёнку во время игры ничего не предлагают купить, случайных товаров нет. Песни и прогресс хранятся на устройстве, играть можно без интернета. В игре есть реклама, подходящая для детей: короткая реклама может появиться после сохранения песни (никогда в первой сессии и никогда, пока ребёнок сочиняет музыку), а видео ради подсказки или костюма всегда по желанию. Ссылка на политику конфиденциальности и кнопка оценки — за проверкой для взрослых.\n\nВ игре: английский, русский, испанский, португальский, немецкий, французский и индонезийский."
+   },
+   "category": "GAME_MUSIC",
+   "contentRating": "3+",
+   "genre": {
+    "en": "Music",
+    "ru": "Музыка"
+   },
+   "shots": {
+    "en": [
+     {
+      "src": "/assets/games/beat-pals/shot-en-1",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/beat-pals/shot-en-2",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/beat-pals/shot-en-3",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/beat-pals/shot-en-4",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/beat-pals/shot-en-5",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/beat-pals/shot-en-6",
+      "w": 720,
+      "h": 1280
+     }
+    ],
+    "ru": [
+     {
+      "src": "/assets/games/beat-pals/shot-ru-1",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/beat-pals/shot-ru-2",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/beat-pals/shot-ru-3",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/beat-pals/shot-ru-4",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/beat-pals/shot-ru-5",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/beat-pals/shot-ru-6",
+      "w": 720,
+      "h": 1280
+     }
+    ]
+   },
+   "og": {
+    "en": "/assets/games/beat-pals/og.jpg",
+    "ru": "/assets/games/beat-pals/og.jpg"
+   },
+   "og_size": {
+    "en": [
+     1200,
+     1200
+    ],
+    "ru": [
+     1200,
+     1200
+    ]
+   }
+  },
+  {
+   "slug": "peel-and-place",
+   "kind": "mobile",
+   "stores": {
+    "google_play": "https://play.google.com/store/apps/details?id=com.HardWorkStudio.PeelPlace"
+   },
+   "en": {
+    "title": "Sticker Book: Peel & Place",
+    "short": "Sticker book for kids: peel stickers and match them to shadows. Page of the day",
+    "full": "A sticker book for kids: peel a sticker, place it on its shadow and fill the page. Peel & Place is a calm sticker puzzle with 6 books, 101 stickers and a new page every day.\n\nSticker book for kids: peel a sticker off the sheet — shhhk! — and put it on its shadow in the picture. Snap! It sparkles. Fill the whole page and the picture comes alive: the chick hops, the rocket drifts, the octopus waves.\n\nA real sticker book on your phone or tablet. Pull a sticker by its corner and watch it curl. Find its shadow on the farm, in the forest, in space, in the underwater town, in Dino Valley or in the winter snow. Wrong place? It slides back to the sheet — no penalty, no timer.\n\nLittle puzzles inside: turn a sticker the right way, put the tree first and then the bird on its branch, find each sticker by its shadow alone. Two identical twins fit either shadow. And every new world brings a puzzle of its own:\n• Forest — «Big and small»: a grown-up animal and its little one, each to its own shadow\n• Dino Valley — «A tower of three»: first a palm or a rock, then a nest, then an egg\n• Winter — «Night and a torch»: on night pages the shadows show only in the light of the sticker you carry\n\nIt all begins with an animated intro: a girl at her desk opens a sticker book, and a kitten sticker comes alive. The first time you open each new world, a short animated trip takes you there. On the first play a gentle voice and a glowing ring lead the way through the first pages, the album, the page of the day and «My picture».\n\nA page for 2 players: on one tablet or phone the sticker sheet splits in half. Each child has their own stickers and the page is shared — fill it together!\n\nEvery day there is a page of the day, and each one puts a shiny sticker in your sticker calendar. Party pages with shiny stickers open on the 1st, 3rd, 7th, 14th and 30th page of the day, then a picture of the month every 30. The calendar counts days, not days in a row: a missed day takes nothing away. Finished pages go into your sticker album, and in «My picture» you put the stickers you collected anywhere you like.\n\nWhat's inside\n• 6 sticker books with 12 pages each: Farm, Forest, Space, Underwater Town, Dino Valley and Winter\n• 101 stickers with friendly faces, big enough for small fingers\n• New puzzles: big and small, a tower of three, night and a torch\n• A page of the day, extra pages and a sticker calendar with party pages\n• A page for 2 players on one device\n• The sticker album and «My picture»\n• An animated intro, a gentle guide for the first play, new sounds and a voice made for the game\n\nMade for children. No chats, no accounts, no personal data, nothing random for money. Farm and Forest come with the game (the Forest opens once the Farm is done). Space, Underwater Town, Dino Valley and Winter are fixed sticker books for grown-ups to buy, one at a time or all four together, and grown-ups can also switch off the ads between pages. Every purchase is one-time, with no subscriptions, and sits in the grown-ups' shop behind a question for grown-ups: every page and sticker of every book is shown there before buying. Nothing is offered to your child during play. Ads are for children only (no personalised ads), never at launch and never in the middle of a page; a video plays only when your child taps the video button.\n\nIn the game: English, Russian, Spanish, Portuguese, German, French and Indonesian."
+   },
+   "ru": {
+    "title": "Книжка наклеек: Наклей-ка!",
+    "short": "Книжка наклеек для детей: отклей наклейку и подбери к тени. Страница дня",
+    "full": "Книжка наклеек для детей: отклей наклейку, посади на её тень и собери страницу. «Наклей-ка!» — спокойная головоломка с наклейками: 6 книжек, 101 наклейка и новая страница каждый день.\n\nКнижка наклеек для детей: отклей наклейку с листа — «ш-ш-ш!» — и посади её на её тень на картинке. Щёлк! — и она блестит. Собери страницу целиком — и картинка оживает: цыплёнок прыгает, ракета летит, осьминог машет.\n\nНастоящая книжка наклеек в телефоне или планшете. Тяни наклейку за уголок — она изгибается. Найди её тень на ферме, в лесу, в космосе, в подводном городе, в долине динозавров или среди зимних сугробов. Не туда? Наклейка мягко вернётся на лист — без штрафов и таймеров.\n\nМаленькие головоломки: поверни наклейку как надо, сначала посади дерево — потом птичку на ветку, найди каждую наклейку только по тени. Наклейки-близнецы подходят к любой из своих теней. А в каждом новом мире — своя головоломка:\n• Лес — «Большой и маленький»: взрослый зверь и его малыш, каждый на свою тень\n• Долина динозавров — «Башня из трёх»: сначала пальма или камень, потом гнездо, потом яйцо\n• Зима — «Ночь и фонарик»: на ночных страницах тени видны только в свете наклейки, которую ты несёшь\n\nИгра начинается с мультяшной заставки: девочка за столом открывает книжку наклеек — и наклейка-котёнок оживает. Когда впервые открываешь новый мир, туда ведёт короткое анимированное путешествие. В первой игре добрый голос и светящееся колечко проводят ребёнка по первым страницам, альбому, странице дня и «Своей картинке».\n\nСтраница на двоих: на одном планшете или телефоне лист делится пополам. У каждого свои наклейки, а страница общая — соберите её вместе!\n\nКаждый день — новая страница дня, и каждая кладёт блестящую наклейку в календарь наклеек. Праздничные страницы с блестящими наклейками открываются на 1-й, 3-й, 7-й, 14-й и 30-й странице дня, а дальше каждые 30 — картинка месяца. Календарь считает дни, а не дни подряд: пропущенный день ничего не отнимает. Собранные страницы встают в альбом наклеек, а в «Своей картинке» наклейки из коллекции можно посадить куда хочешь.\n\nЧто внутри\n• 6 книжек наклеек по 12 страниц: Ферма, Лес, Космос, Подводный город, Долина динозавров и Зима\n• 101 наклейка с добрыми мордашками — крупные, для маленьких пальцев\n• Новые головоломки: «Большой и маленький», «Башня из трёх», «Ночь и фонарик»\n• Страница дня, дополнительные страницы и календарь наклеек с праздничными страницами\n• Страница на двоих на одном устройстве\n• Альбом наклеек и «Своя картинка»\n• Мультяшная заставка, добрый помощник в первой игре, новые звуки и голос, сделанные для игры\n\nСделано для детей. Без чатов, аккаунтов, персональных данных и без случайного за деньги. Ферма и Лес входят в игру (Лес открывается, когда собрана Ферма). Космос, Подводный город, Долина динозавров и Зима — фиксированные книжки наклеек, их покупают взрослые: по одной или все четыре сразу; ещё взрослые могут отключить рекламу между страницами. Все покупки разовые, без подписок, и лежат в магазине для взрослых, который открывается только после вопроса для взрослых: там до покупки видны все страницы и наклейки каждой книжки. Во время игры ребёнку ничего не предлагают. Реклама только детская (без персонализации), никогда при запуске и посреди страницы; видео — только когда ребёнок сам нажмёт кнопку с видео.\n\nВ игре: английский, русский, испанский, португальский, немецкий, французский и индонезийский."
+   },
+   "category": "GAME_PUZZLE",
+   "contentRating": "3+",
+   "genre": {
+    "en": "Puzzle",
+    "ru": "Головоломка"
+   },
+   "shots": {
+    "en": [
+     {
+      "src": "/assets/games/peel-and-place/shot-en-1",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/peel-and-place/shot-en-2",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/peel-and-place/shot-en-3",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/peel-and-place/shot-en-4",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/peel-and-place/shot-en-5",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/peel-and-place/shot-en-6",
+      "w": 720,
+      "h": 1280
+     }
+    ],
+    "ru": [
+     {
+      "src": "/assets/games/peel-and-place/shot-ru-1",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/peel-and-place/shot-ru-2",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/peel-and-place/shot-ru-3",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/peel-and-place/shot-ru-4",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/peel-and-place/shot-ru-5",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/peel-and-place/shot-ru-6",
+      "w": 720,
+      "h": 1280
+     }
+    ]
+   },
+   "og": {
+    "en": "/assets/games/peel-and-place/og.jpg",
+    "ru": "/assets/games/peel-and-place/og.jpg"
+   },
+   "og_size": {
+    "en": [
+     1200,
+     1200
+    ],
+    "ru": [
+     1200,
+     1200
+    ]
+   }
+  },
+  {
+   "slug": "mahjong-dragon",
+   "kind": "mobile",
+   "stores": {
+    "google_play": "https://play.google.com/store/apps/details?id=com.HardWorkStudio.MahjongDragonQuest"
+   },
+   "en": {
+    "title": "Mahjong Dragon: Tile Match",
+    "short": "Relaxing mahjong puzzle: pair 3 tiles, clear 1000 levels and collect treasures!",
+    "full": "Mahjong Dragon Quest is a relaxing mahjong tile match puzzle with a cheerful little dragon as your guide. Tap tiles to move them into the tray and match 3 identical tiles to clear them. Clear the whole board to win the level!\n\nIt is easy to learn and hard to put down: a calm triple tile game that trains your memory and attention one short level at a time. Night pagodas, cherry blossoms and lanterns set a peaceful mood for every mahjong puzzle.\n\n🀄 HOW TO PLAY\n• Tap a tile to move it into the tray at the bottom\n• Match 3 identical tiles and they disappear\n• Plan ahead: when the tray is full, the level is lost\n• Clear all tiles from the board to win and earn up to 3 stars\n\n🐉 GAME FEATURES\n• 1000 levels, from easy warm-ups to tricky tile towers\n• Classic mahjong solitaire feeling with a modern match 3 tiles twist\n• Helpful boosters: Undo, Hint and Shuffle when you get stuck\n• Daily rewards: come back every day, the 7th day brings a treasure chest\n• Dragon Treasures: find treasures as you win levels and complete albums for big rewards\n• Daily Lucky Spin, free coins, a star chest and a piggy bank that fills up as you play\n• Bright fruit, flower and object tiles that are easy to see on any phone\n• No timer pressure: play at your own pace, perfect for adults and seniors\n• 12 languages: English, Spanish, Portuguese, French, German, Italian, Turkish, Indonesian, Russian, Chinese, Japanese and Korean\n\n🧠 WHY YOU WILL LOVE IT\nWhether you are a long-time mahjong fan or new to tile matching games, Mahjong Dragon Quest offers a gentle brain teaser for a coffee break, the commute or a quiet evening. Each level is a small puzzle to solve: look, think, match and clear!\n\nDownload Mahjong Dragon Quest for free and start your tile match journey with the dragon today!"
+   },
+   "ru": {
+    "title": "Маджонг Дракон: три плитки",
+    "short": "Спокойный маджонг: собирайте по 3 плитки, 1000 уровней и дракончик-помощник",
+    "full": "Mahjong Dragon Quest — спокойная головоломка маджонг: собирайте одинаковые плитки по три вместе с весёлым дракончиком-помощником. Нажимайте на плитки, чтобы переместить их на подставку, и собирайте по 3 одинаковые — они исчезнут. Очистите поле, чтобы пройти уровень!\n\nПравила понятны с первой минуты, а оторваться трудно: короткие уровни тренируют память и внимание. Ночные пагоды, цветущая сакура и фонарики создают умиротворяющую атмосферу в каждой партии маджонга.\n\n🀄 КАК ИГРАТЬ\n• Нажмите на плитку — она переместится на подставку внизу\n• Соберите 3 одинаковые плитки — и они исчезнут\n• Думайте наперёд: если подставка заполнится, уровень проигран\n• Уберите все плитки с поля, чтобы победить и получить до 3 звёзд\n\n🐉 ОСОБЕННОСТИ\n• 1000 уровней — от лёгкой разминки до хитрых башен из плиток\n• Классический пасьянс маджонг с современной механикой «собери 3 плитки»\n• Бустеры: отмена хода, подсказка и перемешивание\n• Ежедневные награды: заходите каждый день — на 7-й день вас ждёт сундук\n• Сокровища дракона: находите сокровища за пройденные уровни и собирайте альбомы с большими наградами\n• Колесо удачи, бесплатные монеты, звёздный сундук и копилка, которая наполняется во время игры\n• Крупные яркие плитки с фруктами, цветами и предметами — их хорошо видно на любом телефоне\n• Без таймера: играйте в своём темпе — подходит взрослым и пожилым игрокам\n• 12 языков, включая русский, английский, немецкий, испанский, китайский и японский\n\n🧠 ПОЧЕМУ ЭТО НРАВИТСЯ\nЛюбите маджонг давно или только знакомитесь с играми на поиск одинаковых плиток — Mahjong Dragon Quest станет приятной разминкой для ума в перерыве, в дороге или тихим вечером. Каждый уровень — маленькая задача: посмотри, подумай, собери и очисти!\n\nСкачайте Mahjong Dragon Quest бесплатно и отправляйтесь в путешествие с дракончиком!"
+   },
+   "category": "GAME_PUZZLE",
+   "contentRating": "3+",
+   "genre": {
+    "en": "Puzzle",
+    "ru": "Головоломка"
+   },
+   "shots": {
+    "en": [
+     {
+      "src": "/assets/games/mahjong-dragon/shot-en-1",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/mahjong-dragon/shot-en-2",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/mahjong-dragon/shot-en-3",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/mahjong-dragon/shot-en-4",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/mahjong-dragon/shot-en-5",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/mahjong-dragon/shot-en-6",
+      "w": 720,
+      "h": 1280
+     }
+    ],
+    "ru": [
+     {
+      "src": "/assets/games/mahjong-dragon/shot-ru-1",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/mahjong-dragon/shot-ru-2",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/mahjong-dragon/shot-ru-3",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/mahjong-dragon/shot-ru-4",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/mahjong-dragon/shot-ru-5",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/mahjong-dragon/shot-ru-6",
+      "w": 720,
+      "h": 1280
+     }
+    ]
+   },
+   "og": {
+    "en": "/assets/games/mahjong-dragon/og.jpg",
+    "ru": "/assets/games/mahjong-dragon/og.jpg"
+   },
+   "og_size": {
+    "en": [
+     1200,
+     1200
+    ],
+    "ru": [
+     1200,
+     1200
+    ]
+   }
+  },
+  {
+   "slug": "hundred-swipes",
+   "kind": "mobile",
+   "stores": {
+    "app_store": "https://apps.apple.com/app/id6830811243"
+   },
+   "en": {
+    "title": "Life Simulator: Hundred Swipes",
+    "short": "Swipe through a whole life: odd jobs, absurd choices and 37 endings to find.",
+    "full": "Hundred Swipes is a life simulator you play one card at a time. You are born with four random traits — a talent, a hometown, a family and a quirk — and from then on every choice is a swipe. Left or right. A lemonade empire or homework. Neon hair or a boring haircut. A tour bus or a quiet life.\n\nFOUR BARS, ONE RULE\nEvery card moves your Joy, Money, Health and Fame. Let a bar run empty and the life ends. Fill it to the top and it ends too: too much joy and you float away laughing, too much money and you dive into a pool of very hard coins. A good life is a balanced one, and that is harder than it looks.\n\nFROM THE FIRST WOBBLY TOOTH TO THE GOLDEN YEARS\nGrow up through childhood, your teens, your twenties, grown-up life, your prime and your golden years. Every stage of life has its own animated 16-bit pixel scene: a backyard in the morning, a schoolyard, downtown at golden hour, a suburb at sunset, a park by the lake at dusk and a porch under the stars. Your own character grows up on screen, from the crib to old age. A full life takes about 70 swipes, five to ten minutes.\n\n37 ENDINGS TO COLLECT\nEvery life ends with an epitaph: the ending, your age, what you are remembered for and the key moments of your story. Some endings come with old age, some with a bar going over the edge, and some with strange turns: tea with very polite aliens, a cave full of cheese, a kingdom of one loyal crab. The codex keeps every ending you have found.\n\nTHE LIFE OF THE DAY\nEvery day everyone gets the same birth. Live it, beat your best age and compare with friends. Every life also has a short code: send it and dare a friend to live your life better.\n\nTHE DEALER OF FATE\nA grinning skull croupier deals every soul a deck of life cards, with an animated intro. He also walks you through your first life with voiced tips, so the first swipes never feel confusing.\n\nDYNASTY, DAILY CHALLENGE, CARD STYLES\nWhen a life ends, you can live as that person's child and grow a family tree. The child gets a steadier start. The life of the day now comes with a daily challenge and a streak of days. Keep playing to unlock card backs and tables: streaks, endings, challenges and generations all open new styles.\n\nMore than 160 story cards, a cast of 33 characters from your mom to a raccoon with excellent manners, and bright 16-bit pixel art.\n\n• A life simulator with real choices and funny consequences\n• Four bars to balance: Joy, Money, Health and Fame\n• Random traits at birth, so every life starts differently\n• 37 endings, the life of the day and life codes for friends\n• Plays offline, no account needed\n• Optional videos: a second chance once per life, or foresight for the next five cards\n\nThe game is free to play, with ads between lives. There are optional one-time purchases: no ads; the crystal ball, which shows on every card which way each choice moves the bars; and the golden deck, which bundles the crystal ball, no ads, a golden card back and a golden table. Nothing in the game is random for money, and no purchase buys a life out of its ending.\n\nIn the game: English, Russian, Spanish, Portuguese, German, French and Indonesian."
+   },
+   "ru": {
+    "title": "Симулятор жизни: Сто свайпов",
+    "short": "Проживи целую жизнь свайпами: нелепые выборы, смешные судьбы и 37 концовок.",
+    "full": "«Сто свайпов» — симулятор жизни, в который играют по одной карте. При рождении тебе достаются четыре случайные черты: талант, родной город, семья и причуда. Дальше каждый выбор — свайп. Влево или вправо. Лимонадная империя или домашка. Неоновые волосы или скучная стрижка. Гастрольный автобус или тихая жизнь.\n\nЧЕТЫРЕ ШКАЛЫ, ОДНО ПРАВИЛО\nКаждая карта двигает Радость, Деньги, Здоровье и Славу. Опустеет шкала — жизнь заканчивается. Заполнится до краёв — тоже: от избытка радости улетаешь со смеху, от избытка денег ныряешь в бассейн очень твёрдых монет. Хорошая жизнь — это равновесие, и удержать его сложнее, чем кажется.\n\nОТ ПЕРВОГО МОЛОЧНОГО ЗУБА ДО ЗОЛОТЫХ ЛЕТ\nДетство, юность, молодость, взрослая жизнь, солидные годы и старость. У каждого возраста своя живая 16-битная пиксельная сцена: двор утром, школьный двор, центр города в золотой час, пригород на закате, парк у озера в сумерках и крыльцо под звёздами. А твой персонаж на экране растёт вместе с тобой: от колыбели до старости. Целая жизнь — около 70 свайпов, пять–десять минут.\n\n37 КОНЦОВОК В КОЛЛЕКЦИЮ\nКаждая жизнь заканчивается эпитафией: концовка, возраст, чем тебя запомнят и главные моменты истории. Одни концовки приходят со старостью, другие — когда шкала переваливает за край, третьи — после странных поворотов: чай с очень вежливыми пришельцами, пещера, полная сыра, королевство из одного преданного краба. Все найденные концовки хранятся в коллекции.\n\nЖИЗНЬ ДНЯ\nКаждый день у всех одно и то же рождение. Проживи его, побей свой рекорд возраста и сравни с друзьями. У каждой жизни есть короткий код: отправь его другу — пусть попробует прожить твою жизнь лучше.\n\nДИЛЕР СУДЬБЫ\nУхмыляющийся череп-крупье раздаёт каждой душе колоду жизненных карт, а начинается всё с анимированного вступления. В первой жизни он проведёт тебя за руку и подскажет голосом, что к чему, так что первые свайпы не собьют с толку.\n\nДИНАСТИЯ, ИСПЫТАНИЕ ДНЯ И СТИЛИ КАРТ\nКогда жизнь закончилась, можно прожить следующую за её ребёнка и вырастить семейное древо: у ребёнка более ровный старт. В жизни дня теперь есть ежедневное испытание и серия дней подряд. А за серии, концовки, испытания и поколения открываются рубашки карт и столы.\n\nБольше 160 сюжетных карт, 33 персонажа от мамы до енота с прекрасными манерами и яркая 16-битная пиксельная графика.\n\n• Симулятор жизни с настоящими выборами и смешными последствиями\n• Четыре шкалы в равновесии: Радость, Деньги, Здоровье, Слава\n• Случайные черты при рождении — каждая жизнь начинается по-своему\n• 37 концовок, жизнь дня и коды жизни для друзей\n• Играется без интернета, без аккаунта\n• Видео по желанию: второй шанс раз за жизнь или предвидение на пять карт вперёд\n\nИгра бесплатная, с рекламой между жизнями. Покупки по желанию, каждая разовая: без рекламы; хрустальный шар, который на каждой карте показывает, в какую сторону выбор сдвигает шкалы; и золотая колода, в которой хрустальный шар, отключённая реклама, золотая рубашка карт и золотой стол. В игре нет ничего случайного за деньги, и ни одна покупка не избавит жизнь от её концовки.\n\nВ игре: английский, русский, испанский, португальский, немецкий, французский и индонезийский."
+   },
+   "app_store_name": "Life Simulator: Hundred Swipes",
+   "contentRating": "4+",
+   "genre": {
+    "en": "Simulation",
+    "ru": "Симулятор"
+   },
+   "shots": {
+    "en": [
+     {
+      "src": "/assets/games/hundred-swipes/shot-en-1",
+      "w": 720,
+      "h": 1564
+     },
+     {
+      "src": "/assets/games/hundred-swipes/shot-en-2",
+      "w": 720,
+      "h": 1564
+     },
+     {
+      "src": "/assets/games/hundred-swipes/shot-en-3",
+      "w": 720,
+      "h": 1564
+     },
+     {
+      "src": "/assets/games/hundred-swipes/shot-en-4",
+      "w": 720,
+      "h": 1564
+     },
+     {
+      "src": "/assets/games/hundred-swipes/shot-en-5",
+      "w": 720,
+      "h": 1564
+     },
+     {
+      "src": "/assets/games/hundred-swipes/shot-en-6",
+      "w": 720,
+      "h": 1564
+     }
+    ],
+    "ru": [
+     {
+      "src": "/assets/games/hundred-swipes/shot-ru-1",
+      "w": 720,
+      "h": 1564
+     },
+     {
+      "src": "/assets/games/hundred-swipes/shot-ru-2",
+      "w": 720,
+      "h": 1564
+     },
+     {
+      "src": "/assets/games/hundred-swipes/shot-ru-3",
+      "w": 720,
+      "h": 1564
+     },
+     {
+      "src": "/assets/games/hundred-swipes/shot-ru-4",
+      "w": 720,
+      "h": 1564
+     },
+     {
+      "src": "/assets/games/hundred-swipes/shot-ru-5",
+      "w": 720,
+      "h": 1564
+     },
+     {
+      "src": "/assets/games/hundred-swipes/shot-ru-6",
+      "w": 720,
+      "h": 1564
+     }
+    ]
+   },
+   "og": {
+    "en": "/assets/games/hundred-swipes/icon-512.jpg",
+    "ru": "/assets/games/hundred-swipes/icon-512.jpg"
+   },
+   "og_size": {
+    "en": [
+     512,
+     512
+    ],
+    "ru": [
+     512,
+     512
+    ]
+   }
+  },
+  {
+   "slug": "five-second-frenzy",
+   "kind": "mobile",
+   "stores": {
+    "app_store": "https://apps.apple.com/app/id6830811232"
+   },
+   "en": {
+    "title": "Five Second Frenzy Mini Games",
+    "short": "One command, five seconds. 40+ reflex mini games, a TV show host, a daily run!",
+    "full": "One command. Five seconds. Go!\n\nWelcome to the show! Five Second Frenzy is a TV game show of tiny mini games, hosted by Tick, a stopwatch with a big mouth. A word slaps onto the screen and Tick shouts it — SNEEZE! DODGE! CROSS THE ROAD! — and you have until the stopwatch hits zero to work out what to do and do it. Make it, and the next one is already on its way. Miss three, and the show is over.\n\nTAP, SWIPE, HOLD, TILT, DRAG\nMore than 40 mini games, each one a different trick. Pop party balloons, slice flying fruit, flick paper into the bin. Find the ball under the cups, remember a code, solve a quick sum. Guide a ring through a maze without touching the walls, connect the dots, fire a slingshot. Hop across a busy road, sneak past a guard, tap to the beat.\n\nFASTER AND FASTER\nEvery few rounds the tempo goes up: the stopwatch still shows five seconds, but they run quicker, and the music speeds up with them. Every tenth round a boss is waiting. Beat it and get a heart back.\n\nEVERY DAY SOMETHING NEW\n• The daily run: one playlist, the same for every player. Share your result grid and see who gets further. On weekends it's a remix: faster, some rounds mirrored.\n• Three missions a day and a career of 30 levels: costumes for Tick, new bosses and the Frenzy+ mode.\n• Tomorrow's gift, streak rewards and an album of every mini game you've won.\n• Duel: two players, one phone, the same tasks in turns.\n\n• A ghost hand shows each new mini game the first time, and a miss tells you what would have worked\n• Plays offline, no account needed\n• Pop-art stickers, a funky beat, vibration you can switch off\n\nFive Second Frenzy shows ads between runs, never during one. A video can give you one more life, only if you want it. In the shop: no ads, and a 4th heart for every free run (try it free first).\n\nIn the game: English, Russian, Spanish, Portuguese, German, French and Indonesian."
+   },
+   "ru": {
+    "title": "Пять секунд мини-игры",
+    "short": "Одна команда, пять секунд. 40+ мини-игр на реакцию, ведущий шоу и забег дня!",
+    "full": "Одна команда. Пять секунд. Вперёд!\n\nДобро пожаловать на шоу! «Пять секунд» — телешоу из коротких мини-игр, а ведёт его Тик, секундомер с громким голосом. На экран вылетает слово, и Тик его выкрикивает — ЧИХНИ! УВЕРНИСЬ! ПЕРЕЙДИ ДОРОГУ! — и пока секундомер не дошёл до нуля, нужно понять, что делать, и сделать. Успел — следующая уже летит. Три промаха — шоу окончено.\n\nТАПАЙ, СВАЙПАЙ, ДЕРЖИ, НАКЛОНЯЙ, ВЕДИ\nБольше 40 мини-игр, и в каждой свой трюк. Лопай праздничные шарики, руби летящие фрукты, брось бумажку в корзину. Найди шарик под стаканчиками, запомни код, реши пример на скорость. Проведи кольцо по лабиринту, не задев стенок, соедини точки, стрельни из рогатки. Перебеги дорогу, прокрадись мимо стража, попадай в ритм.\n\nВСЁ БЫСТРЕЕ И БЫСТРЕЕ\nКаждые несколько раундов темп растёт: на секундомере всё те же пять секунд, но они бегут быстрее, и музыка ускоряется вместе с ними. Каждый десятый раунд ждёт босс. Победил — вернул сердце.\n\nКАЖДЫЙ ДЕНЬ ЧТО-ТО НОВОЕ\n• Забег дня: один плейлист, одинаковый у всех. Поделись сеткой результата и узнай, кто дальше. По выходным — ремикс: быстрее, часть раундов в зеркале.\n• Три задания в день и карьера из 30 уровней: костюмы для Тика, новые боссы и режим «Френзи+».\n• Подарок на завтра, награды за серию дней и альбом всех пройденных мини-игр.\n• Дуэль: двое, один телефон, одни и те же задания по очереди.\n\n• Рука-подсказка показывает каждую новую мини-игру в первый раз, а после промаха игра говорит, что нужно было сделать\n• Играется без интернета, аккаунт не нужен\n• Поп-арт стикеры, фанковый бит, вибрацию можно выключить\n\nВ игре есть реклама между забегами, но никогда — во время забега. Видео может дать ещё одну жизнь — только если ты сам этого хочешь. В магазине: отключение рекламы и 4-е сердце для каждого забега (сначала можно попробовать бесплатно).\n\nВ игре: английский, русский, испанский, португальский, немецкий, французский и индонезийский."
+   },
+   "app_store_name": "Five Second Frenzy Mini Games",
+   "contentRating": "4+",
+   "genre": {
+    "en": "Arcade",
+    "ru": "Аркада"
+   },
+   "shots": {
+    "en": [
+     {
+      "src": "/assets/games/five-second-frenzy/shot-en-1",
+      "w": 720,
+      "h": 1564
+     },
+     {
+      "src": "/assets/games/five-second-frenzy/shot-en-2",
+      "w": 720,
+      "h": 1564
+     },
+     {
+      "src": "/assets/games/five-second-frenzy/shot-en-3",
+      "w": 720,
+      "h": 1564
+     },
+     {
+      "src": "/assets/games/five-second-frenzy/shot-en-4",
+      "w": 720,
+      "h": 1564
+     },
+     {
+      "src": "/assets/games/five-second-frenzy/shot-en-5",
+      "w": 720,
+      "h": 1564
+     },
+     {
+      "src": "/assets/games/five-second-frenzy/shot-en-6",
+      "w": 720,
+      "h": 1564
+     }
+    ],
+    "ru": [
+     {
+      "src": "/assets/games/five-second-frenzy/shot-ru-1",
+      "w": 720,
+      "h": 1564
+     },
+     {
+      "src": "/assets/games/five-second-frenzy/shot-ru-2",
+      "w": 720,
+      "h": 1564
+     },
+     {
+      "src": "/assets/games/five-second-frenzy/shot-ru-3",
+      "w": 720,
+      "h": 1564
+     },
+     {
+      "src": "/assets/games/five-second-frenzy/shot-ru-4",
+      "w": 720,
+      "h": 1564
+     },
+     {
+      "src": "/assets/games/five-second-frenzy/shot-ru-5",
+      "w": 720,
+      "h": 1564
+     },
+     {
+      "src": "/assets/games/five-second-frenzy/shot-ru-6",
+      "w": 720,
+      "h": 1564
+     }
+    ]
+   },
+   "og": {
+    "en": "/assets/games/five-second-frenzy/icon-512.jpg",
+    "ru": "/assets/games/five-second-frenzy/icon-512.jpg"
+   },
+   "og_size": {
+    "en": [
+     512,
+     512
+    ],
+    "ru": [
+     512,
+     512
+    ]
+   }
+  },
+  {
+   "slug": "trampoline-draw",
+   "kind": "web",
+   "stores": {
+    "web": "https://easyworkstudio-us.github.io/games/trampoline-draw/"
+   },
+   "genre": {
+    "en": "Arcade",
+    "ru": "Аркада"
+   },
+   "contentRating": "0+",
+   "en": {
+    "title": "Trampoline Draw",
+    "short": "Draw trampolines and keep the ball bouncing!",
+    "full": "A line-drawing arcade game: a cheerful ball is falling and only a trampoline you draw can save it. Draw a line and it turns springy, bouncing the ball upwards. Climb higher and higher as the daytime sky turns into night, collect stars and avoid the mines that appear after the first few metres. Ink is limited but slowly refills, and stars refill it. Lines vanish after a few seconds, so you have to keep drawing. Bounce without pauses for combos. Your score is the height plus points for stars. Watch an ad to slow time down for 5 seconds, up to twice per run.",
+    "howto": "Swipe your finger or mouse under the ball to draw a trampoline line: the ball bounces off it upwards. Draw new lines to climb higher and keep an eye on the ink bar in the upper left corner. Collect stars: they give points and ink. Touching a mine blows the ball up, and if it falls off the bottom of the screen, the run ends.",
+    "keywords": "trampoline, draw, lines, ball, bounce, drawing, stars, high score, arcade"
+   },
+   "ru": {
+    "title": "Нарисуй Батут: Спаси Мяч!",
+    "short": "Рисуй батуты пальцем и не дай шарику упасть!",
+    "full": "Аркада с рисованием линий: весёлый шарик падает, и спасти его может только нарисованный батут. Проведите линию — она станет упругой и подбросит шарик вверх. Поднимайтесь всё выше, пока дневное небо сменяется ночным, собирайте звёзды и облетайте мины, которые появляются после первых метров. Чернила ограничены, но понемногу восстанавливаются, а звёзды их пополняют. Линии исчезают через несколько секунд, так что рисовать придётся постоянно. Отскакивайте без пауз ради комбо. Счёт — это высота плюс очки за звёзды. За просмотр рекламы можно на 5 секунд замедлить время, до двух раз за забег.",
+    "howto": "Проведите пальцем или мышью под шариком, чтобы нарисовать линию-батут: шарик отскочит от неё вверх. Рисуйте новые линии, чтобы подниматься выше, и следите за шкалой чернил вверху слева. Собирайте звёзды: они дают очки и чернила. Касание мины — взрыв, а если шарик упадёт за нижний край экрана, забег закончится.",
+    "keywords": "батут, рисование, линии, шарик, прыжки, рисовать линии, звёзды, рекорд, аркада"
+   },
+   "shots": {
+    "en": [
+     {
+      "src": "/assets/games/trampoline-draw/shot-en-1",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/trampoline-draw/shot-en-2",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/trampoline-draw/shot-en-3",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/trampoline-draw/shot-en-4",
+      "w": 720,
+      "h": 1280
+     }
+    ],
+    "ru": [
+     {
+      "src": "/assets/games/trampoline-draw/shot-ru-1",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/trampoline-draw/shot-ru-2",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/trampoline-draw/shot-ru-3",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/trampoline-draw/shot-ru-4",
+      "w": 720,
+      "h": 1280
+     }
+    ]
+   },
+   "og": {
+    "en": "/assets/games/trampoline-draw/og-en.jpg",
+    "ru": "/assets/games/trampoline-draw/og-ru.jpg"
+   },
+   "og_size": {
+    "en": [
+     1200,
+     675
+    ],
+    "ru": [
+     1200,
+     675
+    ]
+   }
+  },
+  {
+   "slug": "pendulum",
+   "kind": "web",
+   "stores": {
+    "web": "https://easyworkstudio-us.github.io/games/pendulum/"
+   },
+   "genre": {
+    "en": "Arcade",
+    "ru": "Аркада"
+   },
+   "contentRating": "0+",
+   "en": {
+    "title": "Pendulum",
+    "short": "Swing a wrecking ball and smash the tower!",
+    "full": "A physics smashing game: a steel ball on a chain hangs over an evening city, next to towers of blocks. Swipe to swing the pendulum and crash into a tower to knock down the required number of blocks before you run out of swings. New elements arrive step by step: glass shatters on any hit, TNT blows up in chains, stone needs a strong swing, the king must be knocked off, bases slide and wind pushes the ball around. There are bonus blitz rounds against the clock and giant boss towers. Stars reward clearing a level in as few swings as possible, and the final blow plays in slow motion. After a win, watch an ad to get a heavy ball (x2.2 mass) for the next level.",
+    "howto": "Swipe your finger or mouse across the screen to push the ball: every swipe uses one swing from the limit. Build up momentum and crash into the tower. The level goal is shown at the start: knock down enough blocks, knock off the king or smash as much as you can before the blitz timer runs out. The fewer swings you use, the more stars you earn. Cleared levels are in the Levels menu.",
+    "keywords": "wrecking ball, physics, tower, smash, pendulum, blocks, destruction, levels, puzzle"
+   },
+   "ru": {
+    "title": "Снеси Башню: Шар-Разрушитель",
+    "short": "Раскачай шар-разрушитель и снеси башню из блоков!",
+    "full": "Физическая разрушалка: стальной шар на цепи висит над вечерним городом, а рядом стоят башни из блоков. Свайпами раскачивайте маятник и врезайтесь в башню, чтобы сбить нужное число блоков, пока не кончились удары. Новые элементы появляются постепенно: стекло бьётся от любого удара, тротил взрывается цепочкой, камень требует сильного замаха, короля нужно сбросить, базы ездят, а ветер сносит шар. Есть бонусные блиц-раунды на время и огромные башни-боссы. Звёзды дают за прохождение в минимум ударов, а последний удар показывается в замедлении. После победы за просмотр рекламы можно взять тяжёлый шар (масса ×2,2) на следующий уровень.",
+    "howto": "Проведите пальцем или мышью по экрану, чтобы подтолкнуть шар: каждый свайп — один удар из лимита. Раскачайте маятник и врежьтесь в башню. Цель уровня показана в начале: сбить нужное число блоков, сбросить короля или за время блица разрушить как можно больше. Чем меньше ударов ушло, тем больше звёзд. Пройденные уровни доступны в меню «Уровни».",
+    "keywords": "разрушение, физика, башня, шар, маятник, блоки, снести, уровни, головоломка"
+   },
+   "shots": {
+    "en": [
+     {
+      "src": "/assets/games/pendulum/shot-en-1",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/pendulum/shot-en-2",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/pendulum/shot-en-3",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/pendulum/shot-en-4",
+      "w": 720,
+      "h": 1280
+     }
+    ],
+    "ru": [
+     {
+      "src": "/assets/games/pendulum/shot-ru-1",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/pendulum/shot-ru-2",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/pendulum/shot-ru-3",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/pendulum/shot-ru-4",
+      "w": 720,
+      "h": 1280
+     }
+    ]
+   },
+   "og": {
+    "en": "/assets/games/pendulum/og-en.jpg",
+    "ru": "/assets/games/pendulum/og-ru.jpg"
+   },
+   "og_size": {
+    "en": [
+     1200,
+     675
+    ],
+    "ru": [
+     1200,
+     675
+    ]
+   }
+  },
+  {
+   "slug": "wire-cutter",
+   "kind": "web",
+   "stores": {
+    "web": "https://easyworkstudio-us.github.io/games/wire-cutter/"
+   },
+   "genre": {
+    "en": "Arcade",
+    "ru": "Аркада"
+   },
+   "contentRating": "0+",
+   "en": {
+    "title": "Wire Cutter",
+    "short": "Cut the right-coloured wires. Wrong one, and boom!",
+    "full": "An attention puzzle: a bomb, a tangle of coloured wires and a card showing which colour to cut. Find every wire of that colour and cut it with a swipe, but the wrong wire sets off the bomb. Each level adds more wires and colours, they tangle more, later they start to sway, and from level 9 you cut two colours at once. There is no timer, so take a careful look. Cut the right wires in a row for combos and points. Levels never run out, and your high score is saved. A hint after an ad makes the right wire glow for 3 seconds, and after a mistake you can continue once per level with a hint.",
+    "howto": "Check the Cut card above the wires: it shows the colour and how many of those wires are left. Swipe your finger or mouse across a wire to cut it. Cut only the shown colour: any other wire sets off the bomb. When every target wire is cut, the bomb is defused and the next level begins.",
+    "keywords": "wires, bomb, defuse, puzzle, colours, attention, swipe, levels"
+   },
+   "ru": {
+    "title": "Перережь Провод: Обезвредь Бомбу!",
+    "short": "Режь провода нужного цвета. Ошибёшься — бабах!",
+    "full": "Головоломка на внимательность: бомба, клубок перепутанных цветных проводов и карточка с цветом, который нужно перерезать. Найдите все провода этого цвета и перережьте их движением пальца, а неверный провод приведёт к взрыву. С каждым уровнем проводов и цветов больше, они сильнее переплетаются, позже начинают покачиваться, а с девятого уровня резать нужно сразу два цвета. Таймера нет, можно спокойно присмотреться. Режьте нужные провода подряд ради комбо и очков. Уровни не заканчиваются, рекорд сохраняется. Подсказка за просмотр рекламы подсветит нужный провод на 3 секунды, а после ошибки можно один раз за уровень продолжить с подсказкой.",
+    "howto": "Посмотрите на карточку «Режь» вверху: там указан цвет и сколько таких проводов осталось. Проведите пальцем или мышью поперёк провода, чтобы перерезать его. Режьте только указанный цвет: любой другой провод взорвёт бомбу. Когда все нужные провода перерезаны, бомба обезврежена и начинается следующий уровень.",
+    "keywords": "провода, бомба, обезвредить, головоломка, цвета, внимательность, свайп, уровни"
+   },
+   "shots": {
+    "en": [
+     {
+      "src": "/assets/games/wire-cutter/shot-en-1",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/wire-cutter/shot-en-2",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/wire-cutter/shot-en-3",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/wire-cutter/shot-en-4",
+      "w": 720,
+      "h": 1280
+     }
+    ],
+    "ru": [
+     {
+      "src": "/assets/games/wire-cutter/shot-ru-1",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/wire-cutter/shot-ru-2",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/wire-cutter/shot-ru-3",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/wire-cutter/shot-ru-4",
+      "w": 720,
+      "h": 1280
+     }
+    ]
+   },
+   "og": {
+    "en": "/assets/games/wire-cutter/og-en.jpg",
+    "ru": "/assets/games/wire-cutter/og-ru.jpg"
+   },
+   "og_size": {
+    "en": [
+     1200,
+     675
+    ],
+    "ru": [
+     1200,
+     675
+    ]
+   }
+  },
+  {
+   "slug": "black-hole",
+   "kind": "web",
+   "stores": {
+    "web": "https://easyworkstudio-us.github.io/games/black-hole/"
+   },
+   "genre": {
+    "en": "Arcade",
+    "ru": "Аркада"
+   },
+   "contentRating": "6+",
+   "en": {
+    "title": "Black Hole",
+    "short": "Steer a black hole: swallow the bad, spare the good!",
+    "full": "An arcade game about a black hole in space: steer it around the screen and its gravity pulls in everything nearby. Angry spiky meteors, red, orange and pink, are there to be swallowed, while the smiling planets and stars should be avoided, because the hole pulls them in too. Each wave asks you to swallow a set number of baddies, and the next wave is faster and denser. Swallow without pauses to grow your combo up to x5 for more points. The hole has three lives, and your score and wave records are saved. The Bigger hole button turns it into a Mega Hole for 10 seconds after an ad, making the baddies much easier to gobble up.",
+    "howto": "Drag anywhere on the screen with your finger or mouse and the hole follows the movement, pulling in everything nearby. Bring it close to the angry spiky meteors to swallow them, and keep it away from the friendly planets and stars: swallowing a friendly one costs a life. Swallow baddies without pauses to grow your combo. When the wave counter fills up, the next wave begins. Three mistakes and the game is over.",
+    "keywords": "black hole, space, gravity, meteors, planets, swallow, waves, combo, arcade"
+   },
+   "ru": {
+    "title": "Голодная Чёрная Дыра",
+    "short": "Управляй чёрной дырой: глотай злых, береги добрых!",
+    "full": "Аркада про чёрную дыру в космосе: ведите её по экрану, и гравитация сама затягивает всё вокруг. Злые колючие метеоры — красные, оранжевые и розовые — нужно поглощать, а улыбчивые планеты и звёздочки нужно обходить стороной, ведь дыра тянет и их. В каждой волне нужно проглотить определённое число злых, а следующая волна быстрее и плотнее. Глотайте без пауз, чтобы комбо росло до ×5 и приносило больше очков. У дыры три жизни, рекорды очков и волн сохраняются. Кнопка «Дыра больше» за просмотр рекламы на 10 секунд превращает дыру в «Мега-дыру», которой глотать злых гораздо проще.",
+    "howto": "Тяните пальцем или мышью в любом месте экрана — дыра движется вслед за движением и притягивает всё, что оказалось рядом. Подводите её к злым колючим метеорам, чтобы поглотить их, и держите подальше от добрых планет и звёзд: проглоченный добрый объект отнимает жизнь. Глотайте злых без пауз, чтобы росло комбо. Когда счётчик волны заполнится, начнётся следующая. После трёх ошибок игра окончена.",
+    "keywords": "чёрная дыра, космос, гравитация, метеоры, планеты, поглощение, волны, комбо, аркада"
+   },
+   "shots": {
+    "en": [
+     {
+      "src": "/assets/games/black-hole/shot-en-1",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/black-hole/shot-en-2",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/black-hole/shot-en-3",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/black-hole/shot-en-4",
+      "w": 720,
+      "h": 1280
+     }
+    ],
+    "ru": [
+     {
+      "src": "/assets/games/black-hole/shot-ru-1",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/black-hole/shot-ru-2",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/black-hole/shot-ru-3",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/black-hole/shot-ru-4",
+      "w": 720,
+      "h": 1280
+     }
+    ]
+   },
+   "og": {
+    "en": "/assets/games/black-hole/og-en.jpg",
+    "ru": "/assets/games/black-hole/og-ru.jpg"
+   },
+   "og_size": {
+    "en": [
+     1200,
+     675
+    ],
+    "ru": [
+     1200,
+     675
+    ]
+   }
+  },
+  {
+   "slug": "spin-the-shield",
+   "kind": "web",
+   "stores": {
+    "web": "https://easyworkstudio-us.github.io/games/spin-the-shield/"
+   },
+   "genre": {
+    "en": "Arcade",
+    "ru": "Аркада"
+   },
+   "contentRating": "0+",
+   "en": {
+    "title": "Spin the Shield",
+    "short": "Spin the shield: block green, let red through!",
+    "full": "A reflex arcade game: an energy core is surrounded by a neon shield with a gap, and charges of two colours fly at it from every side. Block the green ones with the shield and let the red ones pass through the gap for the core to absorb. The speed grows, charges come more often, and every right move adds to your combo and score. A mistake costs one of three lives. Your high score is saved, runs are short, and you will want another go right away. Watch an ad to widen the gap for 10 seconds, and when you run out of lives you can get one more, once per run.",
+    "howto": "Move your finger or mouse around the screen: the shield turns so that the gap points at your finger. Let red charges through the gap into the core. Meet green charges with the solid part of the shield. If a red one hits the shield or a green one slips through the gap, you lose a life. The longer you go without mistakes, the bigger your combo and score.",
+    "keywords": "shield, core, reflex, neon, colours, skill, combo, high score, arcade"
+   },
+   "ru": {
+    "title": "Защити Ядро: Крути Щит!",
+    "short": "Крути щит: зелёные блокируй, красные пропускай!",
+    "full": "Аркада на реакцию: энергетическое ядро окружено неоновым щитом с прорезью, а со всех сторон к нему летят заряды двух цветов. Зелёные нужно отбить щитом, а красные — пропустить сквозь прорезь, и ядро их поглотит. Скорость растёт, заряды летят всё чаще, а каждый верный ход увеличивает комбо и счёт. Ошибка стоит одной из трёх жизней. Рекорд сохраняется, забеги короткие, а сыграть ещё раз хочется сразу. За просмотр рекламы можно на 10 секунд расширить прорезь, а когда жизни кончатся — один раз получить ещё одну.",
+    "howto": "Ведите пальцем или мышью по экрану: щит поворачивается, а прорезь смотрит туда, где ваш палец. Красные заряды пропускайте через прорезь к ядру. Зелёные встречайте сплошной частью щита. Если красный врежется в щит или зелёный проскочит в прорезь, вы теряете жизнь. Чем дольше держитесь без ошибок, тем больше комбо и выше счёт.",
+    "keywords": "щит, ядро, реакция, неон, цвета, ловкость, комбо, рекорд, аркада"
+   },
+   "shots": {
+    "en": [
+     {
+      "src": "/assets/games/spin-the-shield/shot-en-1",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/spin-the-shield/shot-en-2",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/spin-the-shield/shot-en-3",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/spin-the-shield/shot-en-4",
+      "w": 720,
+      "h": 1280
+     }
+    ],
+    "ru": [
+     {
+      "src": "/assets/games/spin-the-shield/shot-ru-1",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/spin-the-shield/shot-ru-2",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/spin-the-shield/shot-ru-3",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/spin-the-shield/shot-ru-4",
+      "w": 720,
+      "h": 1280
+     }
+    ]
+   },
+   "og": {
+    "en": "/assets/games/spin-the-shield/og-en.jpg",
+    "ru": "/assets/games/spin-the-shield/og-ru.jpg"
+   },
+   "og_size": {
+    "en": [
+     1200,
+     675
+    ],
+    "ru": [
+     1200,
+     675
+    ]
+   }
+  },
+  {
+   "slug": "time-freeze",
+   "kind": "web",
+   "stores": {
+    "web": "https://easyworkstudio-us.github.io/games/time-freeze/"
+   },
+   "genre": {
+    "en": "Arcade",
+    "ru": "Аркада"
+   },
+   "contentRating": "0+",
+   "en": {
+    "title": "Time Freeze",
+    "short": "Stop time and guide the hero past saws and lasers!",
+    "full": "A runner where you stop time: the hero runs up a corridor full of traps on its own, and you can freeze the world. While time stands still you can drag the hero to safety, but energy is limited: the meter at the bottom drains with every move and refills while time runs. Moving lasers, spinning saws and barriers with a shifting gap stand in the way, and the speed grows with distance. The hero has three lives, and slipping past a trap by a hair earns a \"Close!\". Set new distance records in metres. A tough section can be skipped by watching an ad (twice per run), and when you run out of lives you can get one more, once per run.",
+    "howto": "Hold the screen to stop time. Keep holding and drag: the hero follows your finger. Let go and time runs again. On a computer, hold the mouse button or Space and move the mouse. Moving costs energy, which refills while time runs. Touching a trap costs a life, and after three mistakes the run is over. Run as far as you can.",
+    "keywords": "time stop, freeze, runner, traps, lasers, saws, reflex, high score"
+   },
+   "ru": {
+    "title": "Останови Время: Беги Через Ловушки",
+    "short": "Останови время и проведи героя мимо пил и лазеров!",
+    "full": "Раннер с остановкой времени: герой сам бежит вверх по коридору, полному ловушек, а вы умеете замораживать мир. Пока время стоит, героя можно перетащить в безопасное место, но энергия ограничена: шкала внизу тает при каждом движении и восполняется, пока время идёт. На пути движущиеся лазеры, вращающиеся пилы и барьеры со сдвигающимся проходом, а скорость растёт с дистанцией. У героя три жизни, а проскочить впритирку к ловушке — это «На волосок!». Ставьте рекорды дистанции в метрах. Трудный участок можно пропустить за просмотр рекламы (дважды за забег), а когда жизни кончатся — один раз получить ещё одну.",
+    "howto": "Зажмите экран, чтобы остановить время. Не отпуская, ведите пальцем: герой сдвинется вслед за ним. Отпустите — время пойдёт снова. На компьютере зажмите кнопку мыши или пробел и ведите мышью. Перемещение тратит энергию, она копится, пока время идёт. Касание ловушки отнимает жизнь, после трёх ошибок забег окончен. Цель — пробежать как можно дальше.",
+    "keywords": "остановка времени, заморозка, раннер, ловушки, лазеры, пилы, реакция, рекорд"
+   },
+   "shots": {
+    "en": [
+     {
+      "src": "/assets/games/time-freeze/shot-en-1",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/time-freeze/shot-en-2",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/time-freeze/shot-en-3",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/time-freeze/shot-en-4",
+      "w": 720,
+      "h": 1280
+     }
+    ],
+    "ru": [
+     {
+      "src": "/assets/games/time-freeze/shot-ru-1",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/time-freeze/shot-ru-2",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/time-freeze/shot-ru-3",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/time-freeze/shot-ru-4",
+      "w": 720,
+      "h": 1280
+     }
+    ]
+   },
+   "og": {
+    "en": "/assets/games/time-freeze/og-en.jpg",
+    "ru": "/assets/games/time-freeze/og-ru.jpg"
+   },
+   "og_size": {
+    "en": [
+     1200,
+     675
+    ],
+    "ru": [
+     1200,
+     675
+    ]
+   }
+  },
+  {
+   "slug": "mirror-parry",
+   "kind": "web",
+   "stores": {
+    "web": "https://easyworkstudio-us.github.io/games/mirror-parry/"
+   },
+   "genre": {
+    "en": "Arcade",
+    "ru": "Аркада"
+   },
+   "contentRating": "6+",
+   "en": {
+    "title": "Mirror Parry",
+    "short": "Swipe to parry the kunai back at the oni!",
+    "full": "A samurai reflex game. Night, a blood-red moon, a ronin in a straw hat stands in the centre while horned oni demons appear around him and hurl kunai. Swipe towards an incoming projectile and the blade sends it straight back at the one who threw it. Every wave brings more enemies who throw faster. Parry in a row to build your combo: the score multiplier climbs up to x5. The hero has three hearts, and your high score is saved. Out of hearts? Watch an ad to continue once with one heart and your score kept.",
+    "howto": "Swipe your finger or mouse towards an incoming kunai and the blade reflects it into the enemy who threw it. On a computer you can use the arrow keys, each parrying in its own direction; P or Esc pauses. A missed kunai costs a heart and resets your combo. Defeat the required number of enemies to clear the wave. Miss three kunai and the game is over.",
+    "keywords": "samurai, ronin, parry, swipe, kunai, oni, reflex, waves, action"
+   },
+   "ru": {
+    "title": "Отбей Пулю: Мастер Парирования",
+    "short": "Отбивай кунаи взмахом клинка и возвращай их врагам!",
+    "full": "Самурайская аркада на реакцию. Ночь, кроваво-красная луна, в центре стоит ронин в соломенной шляпе, а вокруг появляются рогатые демоны-они и мечут в него кунаи. Свайпните навстречу летящему снаряду, и клинок отразит его обратно в того, кто бросил. С каждой волной врагов больше и бросают они быстрее. Отбивайте подряд, чтобы набрать комбо: множитель очков растёт до ×5. У героя три сердца, рекорд сохраняется. Если сердца кончились, один раз можно продолжить за просмотр рекламы с последним сердцем и сохранённым счётом.",
+    "howto": "Проведите пальцем или мышью в сторону летящего куная — клинок отразит его, и кунай поразит бросившего врага. На компьютере можно играть стрелками: каждая отбивает в свою сторону, P или Esc — пауза. Пропущенный кунай отнимает сердце и сбрасывает комбо. Победите нужное число врагов, чтобы пройти волну. После трёх пропущенных кунаев игра окончена.",
+    "keywords": "самурай, ронин, парирование, свайп, кунай, демоны, реакция, волны, экшен"
+   },
+   "shots": {
+    "en": [
+     {
+      "src": "/assets/games/mirror-parry/shot-en-1",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/mirror-parry/shot-en-2",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/mirror-parry/shot-en-3",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/mirror-parry/shot-en-4",
+      "w": 720,
+      "h": 1280
+     }
+    ],
+    "ru": [
+     {
+      "src": "/assets/games/mirror-parry/shot-ru-1",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/mirror-parry/shot-ru-2",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/mirror-parry/shot-ru-3",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/mirror-parry/shot-ru-4",
+      "w": 720,
+      "h": 1280
+     }
+    ]
+   },
+   "og": {
+    "en": "/assets/games/mirror-parry/og-en.jpg",
+    "ru": "/assets/games/mirror-parry/og-ru.jpg"
+   },
+   "og_size": {
+    "en": [
+     1200,
+     675
+    ],
+    "ru": [
+     1200,
+     675
+    ]
+   }
+  },
+  {
+   "slug": "orbit-escape",
+   "kind": "web",
+   "stores": {
+    "web": "https://easyworkstudio-us.github.io/games/orbit-escape/"
+   },
+   "genre": {
+    "en": "Arcade",
+    "ru": "Аркада"
+   },
+   "contentRating": "0+",
+   "en": {
+    "title": "Orbit Escape",
+    "short": "Break orbit at the right moment and hit every crystal!",
+    "full": "A one-tap space puzzle. A comet circles a planet, and one tap breaks it away so it flies off in a straight line. Time it right to smash the pink crystal targets on the way and get caught by the next planet's orbit, where the comet circles again and waits for your next tap. A level is cleared when every target is down. The further you go, the more planets and targets there are, and the crystals get smaller. Levels never run out, and each one is checked to be solvable. Hit several targets in one flight for a Double or a Triple. Stuck? Watch an ad to turn on the aim line for 5 seconds.",
+    "howto": "The comet orbits on its own. Tap the screen or press Space to break away and fly along the tangent. Fly through crystals to smash them. If another planet is in your path, the comet gets caught by its orbit. If the comet drifts into open space while targets remain, the attempt is lost and the level restarts. Smash every crystal to unlock the next level.",
+    "keywords": "orbit, space, planets, comet, timing, one tap, levels, puzzle"
+   },
+   "ru": {
+    "title": "Прыжок с Орбиты: Космос",
+    "short": "Сорвись с орбиты в нужный миг и сбей все кристаллы!",
+    "full": "Космическая головоломка в одно касание. Комета кружит по орбите планеты, а касание срывает её с орбиты, и дальше она летит по прямой. Поймайте момент, чтобы по пути сбить розовые кристаллы-мишени и попасть на орбиту следующей планеты: там комета снова закружится и будет ждать нового касания. Уровень пройден, когда сбиты все мишени. Чем дальше, тем больше планет и мишеней, а сами кристаллы меньше. Уровни не заканчиваются, и каждый проверен на проходимость. Сбейте несколько мишеней за один полёт — «Дуплет!», «Триплет!». Если не получается, за просмотр рекламы можно на 5 секунд включить прицел с траекторией полёта.",
+    "howto": "Комета сама вращается по орбите. Нажмите на экран или пробел, чтобы сорваться и полететь по касательной. Пролетайте сквозь кристаллы, чтобы сбить их. Если на пути окажется другая планета, комета зацепится за её орбиту. Если комета улетит в открытый космос, а мишени ещё остались, попытка проиграна и уровень начинается заново. Сбейте все кристаллы, чтобы открыть следующий уровень.",
+    "keywords": "орбита, космос, планеты, комета, тайминг, одно касание, уровни, головоломка"
+   },
+   "shots": {
+    "en": [
+     {
+      "src": "/assets/games/orbit-escape/shot-en-1",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/orbit-escape/shot-en-2",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/orbit-escape/shot-en-3",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/orbit-escape/shot-en-4",
+      "w": 720,
+      "h": 1280
+     }
+    ],
+    "ru": [
+     {
+      "src": "/assets/games/orbit-escape/shot-ru-1",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/orbit-escape/shot-ru-2",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/orbit-escape/shot-ru-3",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/orbit-escape/shot-ru-4",
+      "w": 720,
+      "h": 1280
+     }
+    ]
+   },
+   "og": {
+    "en": "/assets/games/orbit-escape/og-en.jpg",
+    "ru": "/assets/games/orbit-escape/og-ru.jpg"
+   },
+   "og_size": {
+    "en": [
+     1200,
+     675
+    ],
+    "ru": [
+     1200,
+     675
+    ]
+   }
+  },
+  {
+   "slug": "stop-and-go",
+   "kind": "web",
+   "stores": {
+    "web": "https://easyworkstudio-us.github.io/games/stop-and-go/"
+   },
+   "genre": {
+    "en": "Arcade",
+    "ru": "Аркада"
+   },
+   "contentRating": "0+",
+   "en": {
+    "title": "Stop & Go",
+    "short": "Hold to move the world. Let go to freeze it.",
+    "full": "A timing puzzle with laser traps: time only moves while your finger is on the screen. Let go and everything freezes: rotating and sliding lasers, the little robot and even the dust in the air. Guide the hero through 12 laser-maze levels to the exit, catch the moment when the path is clear and slip through by a hair. The fewer mistakes you make on a level, the more stars you get: a flawless run earns three. Replay cleared levels from the Levels menu and collect all 36 stars. If a level just won't give in, you can skip it by watching an ad.",
+    "howto": "Hold the screen or the mouse button to let time run and the robot move up towards the exit. Drag left and right to steer. Let go and the world freezes along with every laser. Touch a laser and the level restarts. Reach the exit at the upper edge of the screen. You get three stars for a flawless run, two for up to two mistakes, and one for any other clear or a skip.",
+    "keywords": "puzzle, timing, lasers, traps, freeze time, levels, robot, stars"
+   },
+   "ru": {
+    "title": "Замри! Лазерные Ловушки",
+    "short": "Держи — мир движется. Отпусти — время стоит.",
+    "full": "Головоломка на тайминг с лазерными ловушками: время идёт, только пока вы держите палец на экране. Отпустили — и всё замирает: вращающиеся и сдвигающиеся лазеры, маленький робот и даже пылинки в воздухе. Проведите героя через 12 уровней лазерных лабиринтов к выходу, ловите момент, когда путь свободен, и проскакивайте впритирку. Чем меньше ошибок на уровне, тем больше звёзд: без единой ошибки — три звезды. Пройденные уровни можно переиграть в меню «Уровни» и собрать все 36 звёзд. Если уровень никак не даётся, его можно пропустить за просмотр рекламы.",
+    "howto": "Зажмите экран или кнопку мыши, чтобы время пошло и робот побежал вверх, к выходу. Ведите пальцем влево и вправо, чтобы рулить. Отпустите — и мир замрёт вместе со всеми лазерами. Касание лазера — и уровень начинается заново. Доберитесь до выхода вверху экрана. Три звезды дают за прохождение без ошибок, две — если ошибок было не больше двух, одну — за любое прохождение или пропуск.",
+    "keywords": "головоломка, тайминг, лазеры, ловушки, остановка времени, уровни, робот, звёзды"
+   },
+   "shots": {
+    "en": [
+     {
+      "src": "/assets/games/stop-and-go/shot-en-1",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/stop-and-go/shot-en-2",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/stop-and-go/shot-en-3",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/stop-and-go/shot-en-4",
+      "w": 720,
+      "h": 1280
+     }
+    ],
+    "ru": [
+     {
+      "src": "/assets/games/stop-and-go/shot-ru-1",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/stop-and-go/shot-ru-2",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/stop-and-go/shot-ru-3",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/stop-and-go/shot-ru-4",
+      "w": 720,
+      "h": 1280
+     }
+    ]
+   },
+   "og": {
+    "en": "/assets/games/stop-and-go/og-en.jpg",
+    "ru": "/assets/games/stop-and-go/og-ru.jpg"
+   },
+   "og_size": {
+    "en": [
+     1200,
+     675
+    ],
+    "ru": [
+     1200,
+     675
+    ]
+   }
+  },
+  {
+   "slug": "gravity-flip",
+   "kind": "web",
+   "stores": {
+    "web": "https://easyworkstudio-us.github.io/games/gravity-flip/"
+   },
+   "genre": {
+    "en": "Arcade",
+    "ru": "Аркада"
+   },
+   "contentRating": "0+",
+   "en": {
+    "title": "Gravity Flip",
+    "short": "Flip gravity with one tap and dodge the spikes!",
+    "full": "A gravity-flipping runner in a neon tunnel. The hero races along the wall, and one tap throws it to the opposite wall. Spikes, spinning saws and laser barriers in the middle of the tunnel rush towards you, and the further you go, the faster it gets. Slip past an obstacle by a hair for a \"Close!\" and chain near misses to heat up the screen. Distance is counted in metres, every 100 m is celebrated with a flash, and your longest run is saved as the record. One-tap controls and short runs you will want to replay. After a crash you can continue once from the same spot by watching an ad.",
+    "howto": "Tap the screen to flip gravity and send the hero to the other wall. On a computer, use the mouse or the Space key. Dodge spikes and saws on the walls and laser barriers in the middle of the tunnel. Any touch of an obstacle ends the run. The further you fly, the faster it gets. Fly as many metres as you can and beat your record.",
+    "keywords": "gravity, flip, runner, neon, spikes, reflex, one tap, endless, arcade"
+   },
+   "ru": {
+    "title": "Переверни Гравитацию: Неоновый Бег",
+    "short": "Меняй гравитацию одним касанием и уворачивайся от шипов!",
+    "full": "Раннер с переворотом гравитации в неоновом туннеле. Герой несётся по стене, а одно касание бросает его к противоположной стене. Навстречу летят шипы, вращающиеся пилы и лазерные барьеры в центре туннеля, и чем дальше забег, тем выше скорость. Проскочите впритирку к препятствию — получите «Близко!», а серия таких пролётов разогревает экран всё ярче. Дистанция считается в метрах, каждые 100 м отмечаются вспышкой, а рекорд дистанции сохраняется. Управление в одно касание и короткие забеги, которые хочется повторить. После аварии можно один раз продолжить забег с того же места за просмотр рекламы.",
+    "howto": "Нажмите на экран, чтобы перевернуть гравитацию: герой перелетит к другой стене. На компьютере можно играть мышью или пробелом. Уворачивайтесь от шипов и пил у стен и от лазерных барьеров в центре туннеля. Любое касание препятствия заканчивает забег. Чем дальше вы пролетите, тем выше скорость. Цель — пролететь как можно больше метров и побить свой рекорд.",
+    "keywords": "гравитация, раннер, неон, переворот, шипы, реакция, одно касание, рекорд, аркада"
+   },
+   "shots": {
+    "en": [
+     {
+      "src": "/assets/games/gravity-flip/shot-en-1",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/gravity-flip/shot-en-2",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/gravity-flip/shot-en-3",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/gravity-flip/shot-en-4",
+      "w": 720,
+      "h": 1280
+     }
+    ],
+    "ru": [
+     {
+      "src": "/assets/games/gravity-flip/shot-ru-1",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/gravity-flip/shot-ru-2",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/gravity-flip/shot-ru-3",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/gravity-flip/shot-ru-4",
+      "w": 720,
+      "h": 1280
+     }
+    ]
+   },
+   "og": {
+    "en": "/assets/games/gravity-flip/og-en.jpg",
+    "ru": "/assets/games/gravity-flip/og-ru.jpg"
+   },
+   "og_size": {
+    "en": [
+     1200,
+     675
+    ],
+    "ru": [
+     1200,
+     675
+    ]
+   }
+  },
+  {
+   "slug": "parcel-sort",
+   "kind": "web",
+   "stores": {
+    "web": "https://easyworkstudio-us.github.io/games/parcel-sort/"
+   },
+   "genre": {
+    "en": "Arcade",
+    "ru": "Аркада"
+   },
+   "contentRating": "0+",
+   "en": {
+    "title": "Parcel Sort",
+    "short": "Sort parcels by colour and shape, fast and without mistakes!",
+    "full": "Parcel sorting against the clock: boxes drop one after another down a chute in a warehouse, and three bins wait around it, each with its own colour and symbol: a circle, a triangle or a square. Send every parcel to the bin with the same colour and shape. Special parcels join step by step: fragile ones fall slowly, express ones fall fast, and both are worth x3; twin boxes are sorted upper half first, then lower half, and a bomb has to be thrown away upwards. Over time the speed grows and the bins swap places. Sort without mistakes to build your combo. You have three lives, your high score is saved, and when you run out you can get one more life once by watching an ad.",
+    "howto": "Swipe a box left, right or down and it flies into the bin on that side. You can also just tap the right bin. On a computer, use the arrow keys or the mouse; Esc pauses. Both the colour and the symbol must match. Swipe a bomb up (Up arrow) or tap it. A wrong bin, a missed box or a bomb going off costs a life.",
+    "keywords": "sorting, parcels, boxes, colours, shapes, warehouse, reflex, swipe, arcade"
+   },
+   "ru": {
+    "title": "Посылки по Цветам: Сортировка",
+    "short": "Сортируй посылки по цвету и форме — быстро и без ошибок!",
+    "full": "Сортировка посылок на скорость: коробки одна за другой падают по жёлобу на складе, а вокруг ждут три ящика, у каждого свой цвет и значок — круг, треугольник или квадрат. Отправьте каждую посылку в ящик с тем же цветом и формой. Постепенно появляются особые посылки: хрупкие падают медленно, срочные — быстро, и обе стоят ×3; двойные коробки сортируются сначала верхом, потом низом, а бомбу нужно выбросить вверх. Со временем скорость растёт, а ящики меняются местами. Сортируйте без ошибок ради комбо. У вас три жизни, рекорд сохраняется, а когда жизни кончатся, один раз можно получить ещё одну за просмотр рекламы.",
+    "howto": "Свайпните коробку влево, вправо или вниз, и она полетит в ящик с той стороны. Можно просто нажать на нужный ящик. На компьютере работают стрелки ← → ↓ и мышь, Esc — пауза. Совпадать должны цвет и значок. Бомбу свайпните вверх (стрелка ↑) или нажмите на неё. Не тот ящик, пропущенная коробка или взрыв бомбы отнимают жизнь.",
+    "keywords": "сортировка, посылки, коробки, цвета, формы, склад, реакция, свайп, аркада"
+   },
+   "shots": {
+    "en": [
+     {
+      "src": "/assets/games/parcel-sort/shot-en-1",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/parcel-sort/shot-en-2",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/parcel-sort/shot-en-3",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/parcel-sort/shot-en-4",
+      "w": 720,
+      "h": 1280
+     }
+    ],
+    "ru": [
+     {
+      "src": "/assets/games/parcel-sort/shot-ru-1",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/parcel-sort/shot-ru-2",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/parcel-sort/shot-ru-3",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "src": "/assets/games/parcel-sort/shot-ru-4",
+      "w": 720,
+      "h": 1280
+     }
+    ]
+   },
+   "og": {
+    "en": "/assets/games/parcel-sort/og-en.jpg",
+    "ru": "/assets/games/parcel-sort/og-ru.jpg"
+   },
+   "og_size": {
+    "en": [
+     1200,
+     675
+    ],
+    "ru": [
+     1200,
+     675
+    ]
+   }
+  }
+ ]
+}
